@@ -1,0 +1,11 @@
+time,label,score,direction,doa_deg,level_db,hint
+01:08:16,knock,0.981,left,10,-44.4,
+01:08:25,unknown,0.369,right,120,-49.3,"[[""Silence"", 0.5859375], [""Speech"", 0.05859375]]"
+01:08:38,doorbell,0.929,left,34,-30.7,
+01:08:46,doorbell,0.839,front,93,-35.9,
+01:08:55,doorbell,0.930,right,137,-30.2,
+01:09:03,unknown,0.698,right,127,-44.2,"[[""Tuning fork"", 0.4140625], [""Bell"", 0.26171875]]"
+01:09:12,knock,0.958,left,10,-17.1,
+01:09:20,knock,0.945,left,10,-17.6,
+01:09:29,knock,0.980,left,10,-12.6,
+01:09:38,knock,0.981,left,10,-29.3,

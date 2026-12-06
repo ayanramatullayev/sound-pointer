@@ -1,0 +1,7 @@
+reachy-mini
+numpy
+requests
+ai-edge-litert      # runs the YAMNet sound model
+sounddevice         # only for --laptop-mic testing
+mediapipe           # hand tracking for Sign to Speech (also brings OpenCV for the camera)
+faster-whisper      # Live Captions; install with: pip install faster-whisper "onnxruntime==1.27.0" "huggingface-hub<2"

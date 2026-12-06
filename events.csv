@@ -1,0 +1,838 @@
+time,label,score,direction,doa_deg,level_db,hint,source,live_deg,fresh_readings,spread_deg
+01:15:52,unknown,0.639,front,90,-50.9,"[[""Telephone"", 0.5859375], [""Dial tone"", 0.33203125]]",heard,90,7,0
+01:16:01,doorbell,0.890,right,149,-36.0,,heard,149,21,1
+01:16:09,unknown,0.455,right,120,-54.5,"[[""tigers)"", 0.5], [""Animal"", 0.4140625]]",heard,120,2,0
+01:16:17,doorbell,0.878,left,50,-27.2,,heard,50,20,0
+01:16:25,doorbell,0.808,front,90,-20.7,,heard,90,21,0
+01:16:34,unknown,0.510,front,63,-52.9,"[[""Silence"", 0.26171875], [""Speech"", 0.1484375]]","heard, unsure",63,0,0
+01:16:42,unknown,0.768,right,149,-36.5,"[[""Telephone"", 0.91796875], [""Dial tone"", 0.73828125]]",heard,149,3,0
+01:16:51,knock,0.963,right,170,-52.1,,its place,89,13,0
+01:16:59,knock,0.955,right,170,-32.9,,its place,90,2,0
+01:17:07,doorbell,0.932,left,49,-47.9,,heard,49,21,0
+01:47:44,knock,0.882,right,170,-15.7,,its place,151,9,3
+01:47:52,unknown,0.701,front,67,-49.6,"[[""Arrow"", 0.1484375], [""swish"", 0.1484375]]",heard,67,14,1
+01:48:01,doorbell,0.977,front,115,-50.2,,learned place,62,0,0
+01:48:12,doorbell,0.881,front,115,-49.6,,learned place,166,0,0
+01:48:20,unknown,0.668,front,65,-54.6,"[[""small room"", 0.1484375], [""Silence"", 0.109375]]",heard,65,2,0
+01:48:29,knock,0.889,right,170,-14.4,,its place,90,9,0
+01:48:37,unknown,0.790,front,87,-53.7,"[[""Tuning fork"", 0.73828125], [""Bell"", 0.26171875]]",heard,87,21,1
+01:48:46,doorbell,0.860,left,49,-29.3,,heard,49,21,0
+01:48:54,doorbell,0.990,front,115,-47.5,,learned place,63,0,0
+01:49:16,unknown,0.636,right,150,-49.4,"[[""Silence"", 0.4140625], [""Music"", 0.19921875]]",heard,150,4,0
+01:49:25,doorbell,0.909,left,43,-44.5,,heard,43,21,2
+01:49:35,unknown,0.606,front,87,-43.9,"[[""Silence"", 0.33203125], [""Speech"", 0.1484375]]","heard, unsure",87,1,0
+01:49:46,unknown,0.620,right,154,-52.7,"[[""Silence"", 0.5], [""Breathing"", 0.26171875]]",heard,154,13,12
+01:49:56,unknown,0.329,right,179,-54.2,"[[""Silence"", 0.73828125], [""Typing"", 0.33203125]]",heard,179,6,0
+01:50:08,doorbell,0.916,front,115,-47.5,,learned place,129,1,0
+02:03:51,unknown,0.733,front,98,-39.1,"[[""Silence"", 0.4140625], [""Speech"", 0.26171875]]","heard, unsure",98,0,0
+02:03:59,unknown,0.433,front,108,-34.7,"[[""Typing"", 0.73828125], [""Computer keyboard"", 0.73828125]]",heard,108,3,0
+02:04:08,unknown,0.590,front,102,-26.0,"[[""Snoring"", 0.73828125], [""Breathing"", 0.73828125]]",heard,102,4,5
+02:04:17,unknown,0.386,right,128,-31.8,"[[""Vehicle"", 0.19921875], [""Animal"", 0.109375]]",heard,128,13,0
+02:04:25,unknown,0.646,right,129,-40.1,"[[""Breathing"", 0.33203125], [""Speech"", 0.26171875]]","heard, unsure",129,0,0
+02:04:34,unknown,0.361,right,126,-39.8,"[[""Typing"", 0.94140625], [""Computer keyboard"", 0.8515625]]",heard,126,2,0
+02:04:44,unknown,0.657,front,64,-41.4,"[[""small room"", 0.19921875], [""Animal"", 0.08203125]]","heard, unsure",64,0,0
+02:04:53,unknown,0.661,front,95,-44.0,"[[""Breathing"", 0.4140625], [""Snort"", 0.26171875]]",heard,95,19,1
+02:05:02,unknown,0.748,front,95,-44.4,"[[""Sneeze"", 0.26171875], [""small room"", 0.1484375]]",heard,95,17,1
+02:05:24,knock,0.831,right,170,-39.6,,its place,96,18,2
+02:05:32,doorbell,0.802,front,107,-52.5,,heard,107,19,2
+02:05:40,unknown,0.662,right,144,-42.7,"[[""small room"", 0.19921875], [""Wood"", 0.109375]]",heard,144,14,4
+02:05:48,unknown,0.542,front,104,-20.0,"[[""Wood"", 0.19921875], [""Sound effect"", 0.1484375]]",heard,104,15,2
+02:05:57,unknown,0.421,right,140,-44.9,"[[""pets"", 0.73828125], [""Dog"", 0.73828125]]",heard,140,6,1
+02:06:05,unknown,0.598,front,77,-53.5,"[[""Rub"", 0.4140625], [""Speech"", 0.33203125]]",heard,77,11,2
+02:06:15,unknown,0.782,left,31,-53.4,"[[""Animal"", 0.1484375], [""small room"", 0.109375]]","heard, unsure",31,0,0
+02:06:23,unknown,0.501,left,19,-54.4,"[[""Silence"", 0.4140625], [""small room"", 0.19921875]]","heard, unsure",19,0,0
+02:06:32,doorbell,0.911,right,139,-39.8,,heard,139,20,1
+02:06:40,doorbell,0.853,front,88,-23.3,,heard,88,21,0
+02:06:48,unknown,0.788,front,86,-38.2,"[[""Telephone"", 0.94140625], [""Alarm"", 0.80078125]]",heard,86,20,1
+02:06:57,unknown,0.796,front,86,-52.1,"[[""Silence"", 0.5], [""Alarm"", 0.19921875]]","heard, unsure",86,1,0
+02:07:06,doorbell,0.927,left,24,-45.7,,heard,24,21,1
+02:07:14,doorbell,0.825,front,72,-54.2,,heard,72,4,14
+02:07:23,unknown,0.665,front,73,-35.4,"[[""Door"", 0.33203125], [""Thunk"", 0.26171875]]",heard,73,4,1
+02:08:25,unknown,0.704,front,83,-53.3,"[[""Silence"", 0.26171875], [""Speech"", 0.19921875]]","heard, unsure",83,0,0
+02:08:46,unknown,0.447,front,77,-53.4,"[[""Silence"", 0.26171875], [""Speech"", 0.109375]]","heard, unsure",77,0,0
+02:08:55,unknown,0.580,front,75,-53.3,"[[""Silence"", 0.26171875], [""Speech"", 0.1484375]]","heard, unsure",75,0,0
+02:09:45,doorbell,0.956,front,115,-50.6,,learned place,32,0,0
+02:10:12,unknown,0.546,front,88,-54.3,"[[""Roar"", 0.33203125], [""tigers)"", 0.33203125]]","heard, unsure",88,1,0
+02:10:30,doorbell,0.948,front,115,-51.0,,learned place,52,0,0
+02:10:38,unknown,0.645,front,69,-40.5,"[[""Music"", 0.109375], [""swish"", 0.109375]]",heard,69,6,0
+02:10:46,unknown,0.685,left,14,-40.6,"[[""Dog"", 0.19921875], [""pets"", 0.19921875]]","heard, unsure",14,1,0
+02:10:55,unknown,0.693,front,63,-54.8,"[[""Speech"", 0.109375], [""Ping"", 0.08203125]]","heard, unsure",63,0,0
+02:11:04,unknown,0.660,left,35,-49.9,"[[""Speech"", 0.26171875], [""Whispering"", 0.19921875]]",heard,35,5,1
+02:11:12,unknown,0.602,front,71,-46.2,"[[""thud"", 0.26171875], [""Thunk"", 0.26171875]]","heard, unsure",71,0,0
+02:11:26,unknown,0.567,front,78,-54.5,"[[""Silence"", 0.26171875], [""Speech"", 0.1484375]]","heard, unsure",78,0,0
+02:11:37,unknown,0.532,front,67,-51.4,"[[""Speech"", 0.33203125], [""Silence"", 0.19921875]]",heard,67,3,0
+02:12:42,unknown,0.554,left,23,-53.1,"[[""Silence"", 0.33203125], [""tigers)"", 0.1484375]]","heard, unsure",23,0,0
+02:12:51,unknown,0.690,front,64,-52.4,"[[""Silence"", 0.4140625], [""Breathing"", 0.19921875]]","heard, unsure",64,0,0
+02:13:03,unknown,0.425,front,66,-54.5,"[[""Silence"", 0.26171875], [""Chant"", 0.19921875]]","heard, unsure",66,0,0
+02:13:13,unknown,0.447,front,65,-53.8,"[[""Silence"", 0.1484375], [""Animal"", 0.109375]]","heard, unsure",65,0,0
+02:13:24,unknown,0.486,front,66,-48.5,"[[""Silence"", 0.26171875], [""Dog"", 0.1484375]]","heard, unsure",66,0,0
+02:13:34,doorbell,0.985,front,115,-53.5,,learned place,6,0,0
+02:13:42,unknown,0.572,front,65,-53.7,"[[""Sliding door"", 0.33203125], [""Cupboard open or close"", 0.19921875]]",heard,65,8,0
+02:14:02,unknown,0.709,front,64,-43.6,"[[""Animal"", 0.26171875], [""Horse"", 0.19921875]]",heard,64,2,0
+02:14:24,unknown,0.624,front,65,-54.1,"[[""Silence"", 0.5], [""Breathing"", 0.1484375]]","heard, unsure",65,0,0
+02:14:32,unknown,0.357,front,68,-23.0,"[[""Speech"", 0.91796875], [""chortle"", 0.04296875]]",heard,68,19,3
+02:14:41,unknown,0.668,front,105,-53.5,"[[""Telephone"", 0.5], [""Speech"", 0.4140625]]",heard,105,18,2
+02:14:49,doorbell,0.914,right,142,-20.8,,heard,142,20,1
+02:14:58,unknown,0.654,front,88,-52.9,"[[""Silence"", 0.26171875], [""small room"", 0.19921875]]",heard,88,9,0
+02:15:08,doorbell,0.827,left,59,-34.8,,heard,59,19,2
+02:15:16,unknown,0.571,front,79,-50.6,"[[""Speech"", 0.80078125], [""small room"", 0.05859375]]",heard,79,17,14
+02:15:24,unknown,0.671,front,78,-38.3,"[[""Speech"", 0.4140625], [""Breathing"", 0.33203125]]","heard, unsure",78,12,21
+02:15:33,unknown,0.735,right,167,-35.1,"[[""Door"", 0.19921875], [""Tap"", 0.19921875]]",heard,167,9,1
+02:15:42,unknown,0.549,front,96,-52.5,"[[""small room"", 0.26171875], [""Rub"", 0.26171875]]",heard,96,11,1
+02:15:50,unknown,0.425,front,72,-37.3,"[[""Speech"", 0.98046875], [""small room"", 0.04296875]]",heard,72,6,0
+02:18:50,unknown,0.349,left,41,-24.7,"[[""Speech"", 0.98046875], [""Speech synthesizer"", 0.03125]]",heard,41,20,1
+02:19:00,unknown,0.444,right,126,-47.6,"[[""Speech"", 0.98046875], [""monologue"", 0.05859375]]",heard,126,7,0
+02:19:09,unknown,0.449,left,33,-31.6,"[[""Speech"", 0.98828125], [""Speech synthesizer"", 0.05859375]]",heard,33,15,0
+02:19:17,unknown,0.715,left,49,-36.0,"[[""Wood"", 0.19921875], [""Rub"", 0.1484375]]",heard,49,3,0
+02:19:28,unknown,0.312,right,128,-29.9,"[[""Speech"", 0.91796875], [""monologue"", 0.08203125]]",heard,128,3,0
+02:19:36,unknown,0.461,left,33,-49.9,"[[""Speech"", 0.80078125], [""Silence"", 0.5859375]]","heard, unsure",33,0,0
+02:19:44,unknown,0.351,right,124,-32.1,"[[""Speech"", 0.98046875], [""monologue"", 0.01953125]]",heard,124,21,1
+02:19:53,unknown,0.799,left,24,-29.7,"[[""Speech"", 0.33203125], [""Knock"", 0.19921875]]",heard,24,9,2
+02:20:01,unknown,0.389,front,78,-24.9,"[[""Speech"", 0.98828125], [""small room"", 0.015625]]",heard,78,18,1
+02:20:09,unknown,0.354,left,30,-45.0,"[[""Speech"", 0.96875], [""monologue"", 0.109375]]",heard,30,9,0
+02:20:18,unknown,0.600,front,66,-39.2,"[[""Speech"", 0.8515625], [""small room"", 0.109375]]",heard,66,15,1
+02:23:48,unknown,0.406,front,89,-32.4,"[[""Speech"", 0.98046875], [""small room"", 0.015625]]",heard,89,14,0
+02:23:57,unknown,0.432,right,140,-22.1,"[[""Speech"", 0.96875], [""Silence"", 0.03125]]",heard,140,11,1
+02:24:06,unknown,0.698,right,128,-51.5,"[[""Silence"", 0.5], [""Animal"", 0.109375]]","heard, unsure",128,0,0
+02:24:14,doorbell,0.877,left,49,-49.9,,heard,49,21,1
+02:24:22,unknown,0.355,right,129,-43.1,"[[""Speech"", 0.96875], [""small room"", 0.015625]]",heard,129,13,0
+02:24:31,unknown,0.349,front,88,-34.7,"[[""Speech"", 0.95703125], [""monologue"", 0.01171875]]",heard,88,10,0
+02:24:39,unknown,0.446,front,100,-23.8,"[[""Speech"", 0.98046875], [""small room"", 0.03125]]",heard,100,13,0
+02:24:47,unknown,0.569,front,99,-45.7,"[[""Speech"", 0.890625], [""small room"", 0.04296875]]",heard,99,2,0
+02:24:55,unknown,0.551,right,147,-46.6,"[[""Pig"", 0.8515625], [""Animal"", 0.66796875]]","heard, unsure",147,0,0
+02:26:17,unknown,0.530,left,52,-28.9,"[[""Speech"", 0.98828125], [""monologue"", 0.0078125]]",heard,52,20,1
+02:26:25,unknown,0.332,left,51,-21.7,"[[""Speech"", 0.98828125], [""small room"", 0.015625]]",heard,51,20,1
+02:27:07,unknown,0.323,right,145,-25.1,"[[""Speech"", 0.91796875], [""monologue"", 0.04296875]]",heard,145,10,0
+02:27:15,unknown,0.364,front,97,-37.0,"[[""Speech"", 0.890625], [""Silence"", 0.015625]]",heard,97,15,1
+02:27:24,unknown,0.373,front,65,-41.5,"[[""Speech"", 0.96875], [""small room"", 0.015625]]",heard,65,13,0
+02:27:32,unknown,0.240,front,80,-23.2,"[[""Speech"", 0.98828125], [""small room"", 0.01953125]]",heard,80,19,3
+02:29:05,unknown,0.635,front,87,-43.5,"[[""Dog"", 0.19921875], [""pets"", 0.19921875]]",heard,87,2,0
+02:29:16,unknown,0.321,right,149,-31.4,"[[""Speech"", 0.98046875], [""monologue"", 0.05859375]]",heard,149,4,0
+02:29:24,unknown,0.368,front,90,-26.2,"[[""Speech"", 0.984375], [""monologue"", 0.01953125]]",heard,90,8,0
+02:29:32,unknown,0.681,left,40,-54.9,"[[""Speech"", 0.73828125], [""Laughter"", 0.05859375]]",heard,40,5,0
+02:29:41,unknown,0.775,left,53,-54.7,"[[""Speech"", 0.890625], [""small room"", 0.1484375]]",heard,53,6,0
+02:29:49,unknown,0.707,front,69,-54.6,"[[""Animal"", 0.26171875], [""pets"", 0.19921875]]","heard, unsure",69,0,0
+02:29:57,unknown,0.647,front,61,-51.0,"[[""Speech"", 0.66796875], [""small room"", 0.1484375]]",heard,61,7,0
+02:30:06,unknown,0.780,front,63,-32.7,"[[""Doorbell"", 0.5859375], [""Ding-dong"", 0.33203125]]",heard,63,21,1
+02:30:15,unknown,0.749,front,64,-25.3,"[[""Tuning fork"", 0.5859375], [""Singing bowl"", 0.33203125]]",heard,64,20,0
+02:30:23,doorbell,0.904,left,42,-49.3,,heard,42,21,1
+02:30:31,unknown,0.483,left,56,-17.1,"[[""Speech"", 0.91796875], [""small room"", 0.05859375]]",heard,56,18,3
+02:36:43,unknown,0.698,right,146,-9.9,"[[""Speech"", 0.73828125], [""small room"", 0.109375]]",heard,146,20,1
+02:36:51,unknown,0.435,front,90,-31.1,"[[""Speech"", 0.890625], [""small room"", 0.04296875]]",heard,90,12,12
+02:37:00,unknown,0.686,front,118,-33.0,"[[""Door"", 0.4140625], [""Knock"", 0.33203125]]","heard, unsure",118,8,37
+02:46:23,unknown,0.363,left,22,-24.8,"[[""Speech"", 0.98828125], [""Speech synthesizer"", 0.04296875]]",heard,22,12,2
+02:46:31,knock,0.807,right,270,-42.3,,its place,65,16,13
+02:46:39,unknown,0.510,left,48,-41.4,"[[""Speech"", 0.98046875], [""Gasp"", 0.04296875]]",heard,48,18,0
+02:46:48,unknown,0.624,left,40,-34.1,"[[""Speech"", 0.80078125], [""Bouncing"", 0.33203125]]",heard,40,7,0
+02:46:56,unknown,0.562,right,135,-23.5,"[[""Speech"", 0.95703125], [""small room"", 0.05859375]]",heard,135,20,0
+02:47:04,unknown,0.360,left,35,-32.0,"[[""Speech"", 0.98046875], [""small room"", 0.04296875]]",heard,35,3,0
+02:47:13,unknown,0.559,front,63,-17.0,"[[""Speech"", 0.95703125], [""small room"", 0.08203125]]",heard,63,18,6
+02:47:26,doorbell,0.955,front,115,-50.6,,learned place,102,0,0
+02:47:41,unknown,0.376,right,177,-53.8,"[[""Wild animals"", 0.5], [""Animal"", 0.4140625]]",heard,177,21,3
+02:47:51,knock,0.910,right,270,-47.6,,its place,90,10,0
+02:47:59,unknown,0.470,front,61,-54.1,"[[""Pig"", 0.73828125], [""Animal"", 0.5]]",heard,61,9,5
+02:48:10,knock,0.930,right,270,-17.7,,its place,90,17,0
+02:48:21,unknown,0.592,front,76,-51.8,"[[""Silence"", 0.19921875], [""small room"", 0.109375]]",heard,76,2,0
+02:48:32,unknown,0.749,right,155,-44.0,"[[""Hands"", 0.96875], [""Finger snapping"", 0.5859375]]",heard,155,2,0
+02:48:41,unknown,0.389,right,135,-51.7,"[[""Speech"", 0.96875], [""small room"", 0.04296875]]",heard,135,14,0
+02:48:49,knock,0.844,right,270,-26.0,,its place,88,7,0
+02:48:57,unknown,0.729,front,72,-52.5,"[[""Animal"", 0.19921875], [""Speech"", 0.1484375]]",heard,72,13,1
+02:49:07,unknown,0.699,front,84,-49.5,"[[""Sneeze"", 0.4140625], [""Silence"", 0.26171875]]",heard,84,6,0
+02:49:17,unknown,0.503,left,18,-32.6,"[[""Finger snapping"", 0.99609375], [""Hands"", 0.98828125]]","heard, unsure",18,0,0
+02:49:34,doorbell,0.858,front,90,-28.0,,heard,90,20,0
+02:49:42,doorbell,0.886,right,156,-35.9,,heard,156,21,3
+02:49:50,doorbell,0.836,front,115,-46.8,,learned place,49,20,30
+02:49:58,doorbell,0.841,left,15,-46.5,,heard,15,21,4
+02:50:06,unknown,0.584,front,96,-43.7,"[[""Doorbell"", 0.66796875], [""Ding-dong"", 0.4140625]]",heard,96,12,6
+02:50:15,doorbell,0.915,right,157,-38.4,,heard,157,21,1
+02:50:27,unknown,0.794,right,134,-51.4,"[[""Silence"", 0.73828125], [""small room"", 0.26171875]]","heard, unsure",134,0,0
+02:54:36,unknown,0.577,front,73,-47.3,"[[""Breathing"", 0.26171875], [""Snort"", 0.26171875]]",heard,73,2,0
+02:54:45,unknown,0.750,right,155,-33.2,"[[""Door"", 0.8515625], [""Tap"", 0.8515625]]",heard,155,2,0
+02:54:54,unknown,0.361,right,158,-42.6,"[[""Speech"", 0.98046875], [""small room"", 0.01953125]]",heard,158,7,0
+03:09:04,unknown,0.346,front,72,-30.5,"[[""Speech"", 0.9921875], [""Speech synthesizer"", 0.05859375]]",heard,72,18,1
+03:09:12,unknown,0.429,front,86,-27.8,"[[""Speech"", 0.91796875], [""Speech synthesizer"", 0.05859375]]",heard,86,20,8
+03:09:21,unknown,0.726,left,25,-25.6,"[[""Speech"", 0.94140625], [""small room"", 0.04296875]]",heard,25,17,14
+03:09:32,unknown,0.768,front,116,-49.7,"[[""Speech"", 0.96875], [""small room"", 0.08203125]]",heard,116,20,0
+03:09:42,unknown,0.667,left,30,-47.8,"[[""Silence"", 0.4140625], [""Coin (dropping)"", 0.33203125]]",heard,30,8,0
+03:09:53,unknown,0.607,left,47,-54.8,"[[""Typing"", 0.8515625], [""Computer keyboard"", 0.73828125]]",heard,47,5,0
+03:10:01,unknown,0.433,front,113,-48.9,"[[""Speech"", 0.80078125], [""Silence"", 0.05859375]]",heard,113,6,0
+03:10:10,doorbell,0.865,front,114,-44.9,,heard,114,21,1
+03:10:18,unknown,0.314,front,108,-30.1,"[[""Speech"", 0.96875], [""monologue"", 0.01171875]]",heard,108,21,1
+03:10:26,unknown,0.373,right,127,-41.3,"[[""Speech"", 0.95703125], [""small room"", 0.01171875]]",heard,127,18,0
+03:10:34,unknown,0.799,left,37,-51.6,"[[""Speech"", 0.5859375], [""Cap gun"", 0.5859375]]",heard,37,8,11
+03:10:43,unknown,0.304,right,132,-22.8,"[[""Speech"", 0.98046875], [""monologue"", 0.04296875]]",heard,132,12,1
+03:10:51,unknown,0.514,front,67,-34.5,"[[""Breathing"", 0.8515625], [""Snoring"", 0.73828125]]",heard,67,13,1
+03:10:59,unknown,0.396,right,124,-33.2,"[[""Speech"", 0.984375], [""monologue"", 0.015625]]",heard,124,19,1
+03:11:07,unknown,0.507,left,39,-19.3,"[[""Speech"", 0.33203125], [""Music"", 0.08203125]]",heard,39,21,1
+03:11:16,unknown,0.408,right,131,-29.7,"[[""Speech"", 0.98828125], [""Speech synthesizer"", 0.015625]]",heard,131,19,0
+03:11:24,unknown,0.323,right,130,-46.5,"[[""Speech"", 0.98828125], [""monologue"", 0.03125]]",heard,130,17,0
+03:11:32,unknown,0.462,front,64,-31.8,"[[""Speech"", 0.98046875], [""monologue"", 0.03125]]",heard,64,15,1
+03:11:41,unknown,0.379,right,158,-25.0,"[[""Speech"", 0.98046875], [""small room"", 0.015625]]",heard,158,13,2
+03:11:49,unknown,0.437,left,46,-12.4,"[[""Speech"", 0.91796875], [""Conversation"", 0.01953125]]",heard,46,18,0
+03:11:57,unknown,0.434,right,163,-35.8,"[[""Speech"", 0.984375], [""small room"", 0.01953125]]",heard,163,14,1
+03:12:06,unknown,0.367,front,73,-25.5,"[[""Speech"", 0.984375], [""small room"", 0.04296875]]",heard,73,20,5
+03:12:14,unknown,0.297,right,127,-46.6,"[[""Speech"", 0.98046875], [""Speech synthesizer"", 0.01953125]]",heard,127,21,1
+03:12:22,unknown,0.408,front,97,-36.2,"[[""Speech"", 0.98046875], [""small room"", 0.01953125]]","heard, unsure",97,21,30
+03:12:31,unknown,0.445,right,132,-49.5,"[[""Speech"", 0.98046875], [""monologue"", 0.03125]]",heard,132,19,1
+03:12:39,unknown,0.389,left,54,-34.8,"[[""Speech"", 0.984375], [""small room"", 0.03125]]",heard,54,21,9
+03:12:47,unknown,0.570,right,132,-45.8,"[[""Speech"", 0.91796875], [""small room"", 0.08203125]]",heard,132,2,0
+03:12:57,unknown,0.374,left,45,-17.8,"[[""Speech"", 0.95703125], [""monologue"", 0.03125]]",heard,45,19,0
+03:13:05,unknown,0.390,left,20,-8.0,"[[""Speech"", 0.9921875], [""monologue"", 0.01953125]]",heard,20,18,1
+03:13:13,unknown,0.342,front,89,-27.6,"[[""Speech"", 0.96875], [""Silence"", 0.08203125]]",heard,89,8,0
+03:13:22,unknown,0.419,left,21,-32.1,"[[""Speech"", 0.96875], [""small room"", 0.015625]]",heard,21,20,1
+03:13:30,unknown,0.388,right,142,-47.5,"[[""Speech"", 0.96875], [""Silence"", 0.04296875]]",heard,142,6,0
+03:16:24,unknown,0.372,front,80,-38.8,"[[""Speech"", 0.98828125], [""monologue"", 0.03125]]",heard,80,15,1
+03:16:32,unknown,0.439,front,118,-24.8,"[[""Speech"", 0.96875], [""small room"", 0.04296875]]","heard, unsure",118,12,27
+03:16:41,knock,0.817,right,170,-48.9,,its place,72,10,4
+13:47:07,unknown,0.521,front,94,-31.5,"[[""Speech"", 0.96875], [""small room"", 0.01953125]]",heard,94,18,1
+13:47:16,unknown,0.390,left,43,-35.0,"[[""Speech"", 0.95703125], [""small room"", 0.01953125]]",heard,43,8,2
+13:47:24,unknown,0.654,front,76,-20.3,"[[""Speech"", 0.95703125], [""Pig"", 0.1484375]]",heard,76,21,1
+13:47:32,unknown,0.538,front,65,-31.2,"[[""Speech"", 0.96875], [""small room"", 0.08203125]]",heard,65,8,0
+13:47:41,unknown,0.299,right,155,-20.5,"[[""Speech"", 0.984375], [""small room"", 0.03125]]",heard,155,13,1
+13:47:49,unknown,0.680,front,63,-38.5,"[[""Speech"", 0.890625], [""small room"", 0.04296875]]",heard,63,19,2
+13:47:57,unknown,0.364,front,86,-25.4,"[[""Speech"", 0.99609375], [""monologue"", 0.01171875]]",heard,86,5,0
+13:48:06,unknown,0.415,front,84,-27.8,"[[""Speech"", 0.33203125], [""Mantra"", 0.05859375]]",heard,84,20,0
+13:48:14,unknown,0.402,left,28,-13.4,"[[""Speech"", 0.984375], [""small room"", 0.03125]]",heard,28,13,1
+13:48:22,unknown,0.451,front,77,-42.9,"[[""Speech"", 0.984375], [""small room"", 0.01953125]]",heard,77,16,3
+13:48:35,knock,0.818,right,170,-19.6,,its place,31,2,0
+13:48:43,unknown,0.535,front,97,-14.9,"[[""Speech"", 0.66796875], [""Music"", 0.19921875]]",heard,97,13,2
+13:48:51,unknown,0.516,front,83,-18.9,"[[""Speech"", 0.96875], [""small room"", 0.01953125]]",heard,83,3,0
+13:48:59,unknown,0.576,front,69,-19.7,"[[""Speech"", 0.94140625], [""small room"", 0.04296875]]",heard,69,11,1
+13:49:09,unknown,0.642,right,135,-24.3,"[[""Speech"", 0.890625], [""small room"", 0.04296875]]",heard,135,9,1
+13:49:18,unknown,0.385,right,131,-27.8,"[[""Speech"", 0.98046875], [""small room"", 0.015625]]",heard,131,9,0
+13:49:27,unknown,0.384,left,41,-26.2,"[[""Speech"", 0.96875], [""chortle"", 0.03125]]",heard,41,10,1
+13:49:36,doorbell,0.833,right,168,-23.6,,heard,168,21,3
+13:49:44,unknown,0.656,front,92,-29.9,"[[""Music"", 0.96875], [""xylophone"", 0.5859375]]","heard, unsure",92,0,0
+13:49:53,unknown,0.581,left,32,-27.6,"[[""Speech"", 0.8515625], [""Rub"", 0.26171875]]",heard,32,17,3
+13:50:05,unknown,0.532,left,51,-28.3,"[[""Speech"", 0.984375], [""monologue"", 0.01953125]]",heard,51,6,1
+13:50:13,unknown,0.368,front,86,-36.0,"[[""Speech"", 0.94140625], [""Television"", 0.01171875]]",heard,86,6,0
+13:50:22,unknown,0.643,front,102,-36.2,"[[""Speech"", 0.26171875], [""Typing"", 0.08203125]]",heard,102,14,1
+13:50:30,unknown,0.350,right,148,-39.7,"[[""Speech"", 0.98046875], [""small room"", 0.05859375]]",heard,148,9,1
+13:50:39,unknown,0.610,left,60,-33.0,"[[""Speech"", 0.94140625], [""small room"", 0.109375]]",heard,60,4,17
+13:50:47,unknown,0.658,left,13,-17.8,"[[""Speech"", 0.5859375], [""and pans"", 0.05859375]]",heard,13,15,0
+13:50:56,unknown,0.422,right,156,-24.3,"[[""Speech"", 0.9921875], [""monologue"", 0.015625]]",heard,156,10,1
+13:51:04,unknown,0.498,front,69,-38.6,"[[""Speech"", 0.66796875], [""Beatboxing"", 0.1484375]]","heard, unsure",69,0,0
+13:51:12,unknown,0.432,front,90,-30.5,"[[""Speech"", 0.8515625], [""Dog"", 0.1484375]]",heard,90,2,0
+13:51:21,unknown,0.469,front,105,-37.7,"[[""Speech"", 0.96875], [""small room"", 0.03125]]",heard,105,11,10
+13:51:30,unknown,0.666,right,157,-30.9,"[[""Speech"", 0.94140625], [""small room"", 0.05859375]]",heard,157,4,2
+13:51:38,unknown,0.573,left,51,-34.4,"[[""Speech"", 0.33203125], [""small room"", 0.1484375]]","heard, unsure",51,0,0
+13:51:47,unknown,0.761,front,96,-25.6,"[[""Door"", 0.33203125], [""Sliding door"", 0.1484375]]",heard,96,10,0
+13:51:55,unknown,0.724,front,63,-37.3,"[[""Door"", 0.5], [""Slam"", 0.33203125]]",heard,63,8,0
+13:52:03,unknown,0.765,front,76,-36.7,"[[""Speech"", 0.33203125], [""Dog"", 0.109375]]",heard,76,3,0
+13:52:12,unknown,0.708,right,164,-40.2,"[[""gunfire"", 0.66796875], [""Explosion"", 0.5]]",heard,164,2,0
+13:52:22,unknown,0.632,front,63,-35.2,"[[""small room"", 0.26171875], [""Bathtub (filling or washing)"", 0.26171875]]",heard,63,11,1
+13:52:30,unknown,0.694,front,61,-35.6,"[[""Animal"", 0.73828125], [""pets"", 0.73828125]]",heard,61,17,0
+13:52:38,unknown,0.507,front,65,-24.8,"[[""Goat"", 0.33203125], [""working animals"", 0.26171875]]",heard,65,6,0
+13:52:47,unknown,0.609,right,151,-36.8,"[[""Speech"", 0.26171875], [""Cowbell"", 0.26171875]]",heard,151,2,0
+13:52:55,unknown,0.616,front,67,-21.3,"[[""Music"", 0.5859375], [""Thunk"", 0.05859375]]",heard,67,15,5
+13:53:03,doorbell,0.822,right,153,-17.8,,heard,153,15,6
+13:53:11,unknown,0.557,front,68,-40.4,"[[""Dog"", 0.5], [""pets"", 0.5]]",heard,68,2,0
+13:53:25,doorbell,0.830,front,69,-43.3,,heard,69,10,3
+13:53:33,unknown,0.657,front,65,-45.6,"[[""small room"", 0.1484375], [""Speech"", 0.109375]]",heard,65,13,1
+13:53:41,unknown,0.578,front,77,-48.6,"[[""Dog"", 0.5], [""Animal"", 0.4140625]]",heard,77,3,0
+13:53:49,unknown,0.541,right,159,-46.1,"[[""Animal"", 0.5], [""Wild animals"", 0.33203125]]",heard,159,6,1
+13:53:58,doorbell,0.869,right,156,-49.4,,heard,156,2,0
+13:54:06,unknown,0.725,front,91,-36.2,"[[""Beatboxing"", 0.4140625], [""Vehicle"", 0.1484375]]",heard,91,2,0
+13:54:14,unknown,0.639,front,89,-37.5,"[[""small room"", 0.19921875], [""Speech"", 0.109375]]",heard,89,8,0
+13:54:22,unknown,0.402,front,91,-40.1,"[[""Beatboxing"", 0.73828125], [""Music"", 0.5859375]]",heard,91,11,0
+13:54:31,unknown,0.697,front,87,-39.8,"[[""Animal"", 0.26171875], [""Dog"", 0.19921875]]",heard,87,8,1
+13:54:39,unknown,0.693,right,145,-40.9,"[[""small room"", 0.1484375], [""Wood"", 0.1484375]]",heard,145,4,1
+13:54:48,unknown,0.655,front,112,-44.1,"[[""Sink (filling or washing)"", 0.33203125], [""faucet"", 0.33203125]]",heard,112,10,12
+13:54:56,unknown,0.740,front,66,-45.9,"[[""Silence"", 0.19921875], [""Computer keyboard"", 0.1484375]]",heard,66,2,0
+13:55:11,unknown,0.789,front,93,-52.2,"[[""Silence"", 0.4140625], [""Speech"", 0.1484375]]",heard,93,4,0
+13:55:20,unknown,0.699,right,144,-54.5,"[[""Silence"", 0.26171875], [""Animal"", 0.109375]]","heard, unsure",144,0,0
+13:55:28,unknown,0.413,front,90,-36.7,"[[""Speech"", 0.984375], [""small room"", 0.01171875]]",heard,90,8,0
+13:55:36,unknown,0.698,front,107,-53.5,"[[""Animal"", 0.26171875], [""Dog"", 0.1484375]]",heard,107,2,0
+13:55:45,unknown,0.651,right,145,-30.8,"[[""Pig"", 0.5859375], [""Animal"", 0.4140625]]",heard,145,4,1
+13:55:53,unknown,0.529,left,25,-53.5,"[[""Animal"", 0.33203125], [""pets"", 0.26171875]]",heard,25,3,0
+13:56:01,unknown,0.719,left,50,-50.0,"[[""Writing"", 0.33203125], [""Speech"", 0.19921875]]",heard,50,2,0
+13:56:10,unknown,0.593,right,177,-51.4,"[[""Speech"", 0.5], [""Dog"", 0.19921875]]","heard, unsure",177,0,0
+13:56:18,unknown,0.485,left,29,-42.6,"[[""Speech"", 0.95703125], [""small room"", 0.08203125]]","heard, unsure",29,0,0
+13:56:26,unknown,0.520,front,97,-54.2,"[[""Snoring"", 0.5], [""Speech"", 0.4140625]]","heard, unsure",97,0,0
+13:56:35,unknown,0.754,front,105,-41.9,"[[""Frog"", 0.8515625], [""Wild animals"", 0.8515625]]",heard,105,20,2
+13:56:43,unknown,0.509,front,90,-39.1,"[[""Speech"", 0.95703125], [""small room"", 0.01953125]]","heard, unsure",90,0,0
+13:56:51,unknown,0.787,right,138,-32.3,"[[""Music"", 0.4140625], [""Chime"", 0.26171875]]",heard,138,4,0
+13:57:00,unknown,0.630,front,100,-53.2,"[[""Speech"", 0.33203125], [""small room"", 0.1484375]]","heard, unsure",100,0,0
+13:57:08,unknown,0.620,front,64,-54.2,"[[""Animal"", 0.19921875], [""working animals"", 0.08203125]]","heard, unsure",64,0,0
+13:57:16,unknown,0.383,front,103,-34.3,"[[""Speech"", 0.96875], [""monologue"", 0.01953125]]","heard, unsure",103,0,0
+13:57:25,unknown,0.527,right,134,-54.4,"[[""Speech"", 0.26171875], [""Breathing"", 0.08203125]]",heard,134,2,0
+13:57:33,unknown,0.650,front,74,-16.8,"[[""Speech"", 0.95703125], [""small room"", 0.05859375]]",heard,74,6,0
+13:57:41,unknown,0.439,right,151,-44.0,"[[""Speech"", 0.94140625], [""small room"", 0.05859375]]",heard,151,17,8
+13:57:50,unknown,0.640,front,99,-29.0,"[[""Speech"", 0.26171875], [""Beatboxing"", 0.1484375]]",heard,99,4,2
+13:58:24,unknown,0.693,?,,-54.5,"[[""Speech"", 0.96875], [""smack"", 0.109375]]",no direction,,0,
+13:58:29,unknown,0.471,?,,-34.7,"[[""Speech"", 0.890625], [""small room"", 0.05859375]]",no direction,,0,
+13:58:34,unknown,0.417,?,,-31.2,"[[""Speech"", 0.98046875], [""monologue"", 0.01953125]]",no direction,,0,
+13:58:40,unknown,0.377,?,,-38.6,"[[""Speech"", 0.96875], [""small room"", 0.01953125]]",no direction,,0,
+13:58:45,unknown,0.362,?,,-15.2,"[[""Speech"", 0.95703125], [""monologue"", 0.03125]]",no direction,,0,
+13:58:50,unknown,0.647,?,,-20.5,"[[""Beatboxing"", 0.26171875], [""Speech"", 0.1484375]]",no direction,,0,
+13:58:55,unknown,0.669,?,,-50.5,"[[""Speech"", 0.5859375], [""small room"", 0.26171875]]",no direction,,0,
+13:59:01,doorbell,0.873,front,115,-54.3,,learned place,,0,
+13:59:06,unknown,0.460,?,,-31.9,"[[""Speech"", 0.96875], [""Conversation"", 0.01953125]]",no direction,,0,
+13:59:11,unknown,0.750,?,,-40.5,"[[""Speech"", 0.94140625], [""small room"", 0.05859375]]",no direction,,0,
+13:59:17,unknown,0.563,?,,-46.1,"[[""Speech"", 0.33203125], [""Animal"", 0.26171875]]",no direction,,0,
+13:59:22,unknown,0.666,?,,-28.2,"[[""Speech"", 0.66796875], [""Beatboxing"", 0.05859375]]",no direction,,0,
+13:59:27,doorbell,0.833,front,115,-47.9,,learned place,,0,
+13:59:33,unknown,0.653,?,,-23.7,"[[""Speech"", 0.73828125], [""small room"", 0.05859375]]",no direction,,0,
+13:59:38,unknown,0.423,?,,-42.5,"[[""Animal"", 0.26171875], [""Dog"", 0.26171875]]",no direction,,0,
+13:59:43,unknown,0.394,?,,-25.6,"[[""Speech"", 0.94140625], [""small room"", 0.04296875]]",no direction,,0,
+13:59:48,unknown,0.667,?,,-22.9,"[[""Speech"", 0.96875], [""Laughter"", 0.08203125]]",no direction,,0,
+13:59:54,unknown,0.476,?,,-47.8,"[[""Speech"", 0.5], [""Sewing machine"", 0.4140625]]",no direction,,0,
+13:59:59,unknown,0.465,?,,-18.7,"[[""Speech"", 0.19921875], [""Vehicle"", 0.1484375]]",no direction,,0,
+14:00:04,unknown,0.651,?,,-46.3,"[[""Speech"", 0.890625], [""Pig"", 0.109375]]",no direction,,0,
+14:00:10,unknown,0.374,?,,-49.0,"[[""Toilet flush"", 0.8515625], [""tigers)"", 0.109375]]",no direction,,0,
+14:00:15,unknown,0.371,?,,-11.8,"[[""Roar"", 0.73828125], [""tigers)"", 0.73828125]]",no direction,,0,
+14:00:20,unknown,0.540,?,,-43.7,"[[""Speech"", 0.98046875], [""small room"", 0.03125]]",no direction,,0,
+14:00:25,unknown,0.513,?,,-26.5,"[[""Speech"", 0.98046875], [""small room"", 0.04296875]]",no direction,,0,
+14:00:31,unknown,0.476,?,,-19.5,"[[""Speech"", 0.94140625], [""small room"", 0.01953125]]",no direction,,0,
+14:00:36,unknown,0.712,?,,-38.8,"[[""Speech"", 0.4140625], [""small room"", 0.109375]]",no direction,,0,
+14:00:41,unknown,0.689,?,,-33.9,"[[""Animal"", 0.33203125], [""pets"", 0.26171875]]",no direction,,0,
+14:00:47,doorbell,0.842,front,115,-49.2,,learned place,,0,
+14:00:52,unknown,0.501,?,,-39.2,"[[""Speech"", 0.95703125], [""small room"", 0.08203125]]",no direction,,0,
+14:00:57,unknown,0.606,?,,-26.2,"[[""Speech"", 0.94140625], [""small room"", 0.109375]]",no direction,,0,
+14:01:02,unknown,0.779,?,,-6.0,"[[""Explosion"", 0.4140625], [""gunfire"", 0.4140625]]",no direction,,0,
+14:01:08,unknown,0.760,?,,-33.6,"[[""Speech"", 0.73828125], [""small room"", 0.08203125]]",no direction,,0,
+14:01:13,unknown,0.640,?,,-25.0,"[[""Bathtub (filling or washing)"", 0.66796875], [""Speech"", 0.1484375]]",no direction,,0,
+14:01:18,unknown,0.403,?,,-16.7,"[[""Speech"", 0.96875], [""Music"", 0.01953125]]",no direction,,0,
+14:01:23,unknown,0.418,?,,-26.9,"[[""Speech"", 0.98046875], [""small room"", 0.01953125]]",no direction,,0,
+14:01:29,unknown,0.581,?,,-22.0,"[[""Speech"", 0.94140625], [""small room"", 0.03125]]",no direction,,0,
+14:01:34,unknown,0.387,?,,-22.7,"[[""Music"", 0.5859375], [""Speech"", 0.03125]]",no direction,,0,
+14:01:39,unknown,0.610,?,,-26.5,"[[""Speech"", 0.5859375], [""small room"", 0.05859375]]",no direction,,0,
+14:01:45,unknown,0.746,?,,-38.0,"[[""Speech"", 0.890625], [""small room"", 0.109375]]",no direction,,0,
+14:01:50,doorbell,0.801,front,115,-50.9,,learned place,,0,
+14:01:55,unknown,0.440,?,,-24.2,"[[""Speech"", 0.95703125], [""monologue"", 0.01953125]]",no direction,,0,
+14:02:00,unknown,0.454,?,,-17.8,"[[""Speech"", 0.96875], [""monologue"", 0.01953125]]",no direction,,0,
+14:02:06,unknown,0.756,?,,-41.0,"[[""Speech"", 0.8515625], [""Hands"", 0.109375]]",no direction,,0,
+14:02:11,unknown,0.568,?,,-38.4,"[[""Speech"", 0.26171875], [""Music"", 0.19921875]]",no direction,,0,
+14:02:16,unknown,0.521,?,,-25.6,"[[""Speech"", 0.95703125], [""small room"", 0.05859375]]",no direction,,0,
+14:02:21,unknown,0.646,?,,-34.6,"[[""Speech"", 0.91796875], [""crinkling"", 0.19921875]]",no direction,,0,
+14:02:27,unknown,0.487,?,,-44.2,"[[""Speech"", 0.890625], [""smoke alarm"", 0.1484375]]",no direction,,0,
+14:02:32,unknown,0.671,?,,-48.4,"[[""Speech"", 0.5], [""Breathing"", 0.05859375]]",no direction,,0,
+14:02:37,unknown,0.783,?,,-51.1,"[[""Speech"", 0.33203125], [""small room"", 0.19921875]]",no direction,,0,
+14:02:43,unknown,0.724,?,,-34.8,"[[""Speech"", 0.19921875], [""small room"", 0.08203125]]",no direction,,0,
+14:02:48,unknown,0.413,?,,-18.3,"[[""Speech"", 0.73828125], [""small room"", 0.04296875]]",no direction,,0,
+14:02:53,unknown,0.381,?,,-47.6,"[[""Speech"", 0.73828125], [""Whistling"", 0.109375]]",no direction,,0,
+14:02:58,unknown,0.402,?,,-24.5,"[[""Music"", 0.5859375], [""Speech"", 0.109375]]",no direction,,0,
+14:03:04,unknown,0.461,?,,-36.2,"[[""Speech"", 0.95703125], [""small room"", 0.01953125]]",no direction,,0,
+14:03:09,unknown,0.412,?,,-14.8,"[[""Speech"", 0.890625], [""Laughter"", 0.04296875]]",no direction,,0,
+14:03:14,unknown,0.438,?,,-22.0,"[[""Speech"", 0.80078125], [""small room"", 0.04296875]]",no direction,,0,
+14:03:19,unknown,0.478,?,,-19.8,"[[""Speech"", 0.5], [""Music"", 0.04296875]]",no direction,,0,
+14:03:25,unknown,0.329,?,,-16.9,"[[""Speech"", 0.890625], [""chortle"", 0.03125]]",no direction,,0,
+14:03:30,unknown,0.495,?,,-27.5,"[[""Speech"", 0.96875], [""monologue"", 0.0078125]]",no direction,,0,
+14:03:35,unknown,0.464,?,,-26.9,"[[""Speech"", 0.80078125], [""small room"", 0.05859375]]",no direction,,0,
+14:03:41,unknown,0.635,?,,-22.5,"[[""Speech"", 0.94140625], [""small room"", 0.08203125]]",no direction,,0,
+14:03:46,unknown,0.770,?,,-40.4,"[[""Speech"", 0.19921875], [""Door"", 0.1484375]]",no direction,,0,
+14:03:51,unknown,0.509,?,,-29.4,"[[""Speech"", 0.890625], [""Dog"", 0.05859375]]",no direction,,0,
+14:03:56,unknown,0.388,?,,-40.4,"[[""Filing (rasp)"", 0.66796875], [""Dog"", 0.66796875]]",no direction,,0,
+14:04:02,unknown,0.534,?,,-28.8,"[[""Bathtub (filling or washing)"", 0.33203125], [""Dog"", 0.33203125]]",no direction,,0,
+14:04:07,doorbell,0.805,front,115,-19.8,,learned place,,0,
+14:04:12,unknown,0.782,?,,-29.7,"[[""Speech"", 0.33203125], [""Door"", 0.1484375]]",no direction,,0,
+14:04:17,unknown,0.639,?,,-18.4,"[[""Speech"", 0.95703125], [""small room"", 0.03125]]",no direction,,0,
+14:04:23,unknown,0.550,?,,-33.5,"[[""Speech"", 0.890625], [""small room"", 0.109375]]",no direction,,0,
+14:04:28,unknown,0.682,?,,-30.4,"[[""Speech"", 0.66796875], [""small room"", 0.19921875]]",no direction,,0,
+14:04:33,unknown,0.419,?,,-23.2,"[[""Speech"", 0.95703125], [""dove"", 0.26171875]]",no direction,,0,
+14:04:39,unknown,0.717,?,,-17.8,"[[""Speech"", 0.4140625], [""Door"", 0.19921875]]",no direction,,0,
+14:04:44,unknown,0.626,?,,-15.5,"[[""crinkling"", 0.4140625], [""small room"", 0.19921875]]",no direction,,0,
+14:04:49,unknown,0.460,?,,-26.6,"[[""Speech"", 0.66796875], [""crinkling"", 0.33203125]]",no direction,,0,
+14:04:54,unknown,0.468,?,,-26.3,"[[""Speech"", 0.73828125], [""Typing"", 0.19921875]]",no direction,,0,
+14:05:00,unknown,0.524,?,,-26.6,"[[""Speech"", 0.890625], [""small room"", 0.08203125]]",no direction,,0,
+14:05:05,unknown,0.795,?,,-51.4,"[[""Speech"", 0.33203125], [""small room"", 0.1484375]]",no direction,,0,
+14:05:10,unknown,0.660,?,,-25.4,"[[""Speech"", 0.80078125], [""small room"", 0.08203125]]",no direction,,0,
+14:05:16,unknown,0.693,?,,-38.3,"[[""Speech"", 0.5], [""Door"", 0.26171875]]",no direction,,0,
+14:05:21,unknown,0.435,?,,-26.0,"[[""Music"", 0.33203125], [""Speech"", 0.26171875]]",no direction,,0,
+14:05:26,unknown,0.356,?,,-34.6,"[[""Speech"", 0.95703125], [""small room"", 0.04296875]]",no direction,,0,
+14:05:31,unknown,0.721,?,,-30.4,"[[""Speech"", 0.33203125], [""Thunk"", 0.1484375]]",no direction,,0,
+14:05:37,unknown,0.666,?,,-44.8,"[[""Speech"", 0.73828125], [""small room"", 0.109375]]",no direction,,0,
+14:05:42,unknown,0.484,?,,-20.0,"[[""Speech"", 0.66796875], [""small room"", 0.1484375]]",no direction,,0,
+14:05:47,unknown,0.630,?,,-19.1,"[[""Speech"", 0.73828125], [""small room"", 0.05859375]]",no direction,,0,
+14:05:52,unknown,0.605,?,,-30.6,"[[""Speech"", 0.5859375], [""Bathtub (filling or washing)"", 0.26171875]]",no direction,,0,
+14:05:58,unknown,0.557,?,,-47.5,"[[""Speech"", 0.73828125], [""Bathtub (filling or washing)"", 0.26171875]]",no direction,,0,
+14:06:03,unknown,0.749,?,,-35.5,"[[""Speech"", 0.80078125], [""Animal"", 0.19921875]]",no direction,,0,
+14:06:08,doorbell,0.829,front,115,-28.0,,learned place,,0,
+14:06:14,unknown,0.711,?,,-25.2,"[[""Speech"", 0.91796875], [""small room"", 0.08203125]]",no direction,,0,
+14:06:19,unknown,0.534,?,,-35.6,"[[""Speech"", 0.98046875], [""Conversation"", 0.01953125]]",no direction,,0,
+14:06:24,unknown,0.643,?,,-20.4,"[[""Speech"", 0.890625], [""small room"", 0.04296875]]",no direction,,0,
+14:06:29,unknown,0.415,?,,-11.1,"[[""Speech"", 0.96875], [""small room"", 0.0078125]]",no direction,,0,
+14:06:35,unknown,0.739,?,,-41.0,"[[""Speech"", 0.8515625], [""small room"", 0.19921875]]",no direction,,0,
+14:06:40,unknown,0.395,?,,-37.1,"[[""Speech"", 0.95703125], [""dove"", 0.03125]]",no direction,,0,
+14:06:45,unknown,0.542,?,,-26.2,"[[""Speech"", 0.94140625], [""small room"", 0.05859375]]",no direction,,0,
+14:06:50,unknown,0.544,?,,-31.5,"[[""Speech"", 0.98828125], [""small room"", 0.04296875]]",no direction,,0,
+14:06:56,unknown,0.368,?,,-37.6,"[[""Speech"", 0.80078125], [""small room"", 0.08203125]]",no direction,,0,
+14:07:01,unknown,0.414,?,,-23.6,"[[""Speech"", 0.96875], [""small room"", 0.015625]]",no direction,,0,
+14:07:06,unknown,0.594,?,,-36.1,"[[""Speech"", 0.66796875], [""Typing"", 0.5]]",no direction,,0,
+14:07:12,unknown,0.362,?,,-27.2,"[[""Speech"", 0.98046875], [""small room"", 0.03125]]",no direction,,0,
+14:07:17,unknown,0.569,?,,-45.3,"[[""Speech"", 0.91796875], [""pets"", 0.05859375]]",no direction,,0,
+14:07:22,unknown,0.412,?,,-34.3,"[[""Speech"", 0.890625], [""Spray"", 0.19921875]]",no direction,,0,
+14:07:27,unknown,0.467,?,,-32.8,"[[""Speech"", 0.73828125], [""eructation"", 0.26171875]]",no direction,,0,
+14:07:33,unknown,0.566,?,,-39.0,"[[""Speech"", 0.95703125], [""small room"", 0.05859375]]",no direction,,0,
+14:07:38,unknown,0.463,?,,-38.6,"[[""Speech"", 0.98046875], [""small room"", 0.03125]]",no direction,,0,
+14:07:43,unknown,0.526,?,,-22.3,"[[""Speech"", 0.94140625], [""small room"", 0.03125]]",no direction,,0,
+14:07:48,unknown,0.406,?,,-28.4,"[[""Speech"", 0.984375], [""small room"", 0.03125]]",no direction,,0,
+14:07:54,unknown,0.426,?,,-19.0,"[[""Speech"", 0.80078125], [""chortle"", 0.109375]]",no direction,,0,
+14:07:59,unknown,0.582,?,,-44.7,"[[""Speech"", 0.91796875], [""small room"", 0.01953125]]",no direction,,0,
+14:08:04,unknown,0.424,?,,-33.1,"[[""Speech"", 0.984375], [""monologue"", 0.01171875]]",no direction,,0,
+14:08:10,unknown,0.434,?,,-39.3,"[[""Speech"", 0.95703125], [""small room"", 0.01953125]]",no direction,,0,
+14:08:15,unknown,0.663,?,,-26.0,"[[""Speech"", 0.96875], [""small room"", 0.05859375]]",no direction,,0,
+14:08:20,unknown,0.422,?,,-32.4,"[[""Speech"", 0.98046875], [""small room"", 0.0078125]]",no direction,,0,
+14:08:25,unknown,0.334,?,,-12.3,"[[""Speech"", 0.98046875], [""small room"", 0.01171875]]",no direction,,0,
+14:08:31,unknown,0.421,?,,-17.2,"[[""Speech"", 0.95703125], [""monologue"", 0.00390625]]",no direction,,0,
+14:08:36,unknown,0.554,?,,-23.7,"[[""Speech"", 0.96875], [""small room"", 0.05859375]]",no direction,,0,
+14:08:41,unknown,0.435,?,,-34.3,"[[""Speech"", 0.96875], [""small room"", 0.03125]]",no direction,,0,
+14:08:46,unknown,0.370,?,,-50.2,"[[""Speech"", 0.98046875], [""small room"", 0.01171875]]",no direction,,0,
+14:08:52,unknown,0.420,?,,-47.4,"[[""Speech"", 0.984375], [""Dog"", 0.04296875]]",no direction,,0,
+14:08:57,unknown,0.402,?,,-18.5,"[[""Speech"", 0.890625], [""small room"", 0.015625]]",no direction,,0,
+14:09:02,unknown,0.348,?,,-35.8,"[[""Speech"", 0.96875], [""small room"", 0.015625]]",no direction,,0,
+14:09:08,unknown,0.423,?,,-27.9,"[[""pets"", 0.80078125], [""Dog"", 0.80078125]]",no direction,,0,
+14:09:13,unknown,0.431,?,,-32.3,"[[""Speech"", 0.890625], [""small room"", 0.04296875]]",no direction,,0,
+14:09:18,unknown,0.465,?,,-48.0,"[[""Speech"", 0.94140625], [""Music"", 0.05859375]]",no direction,,0,
+14:09:23,unknown,0.661,?,,-51.2,"[[""Speech"", 0.80078125], [""small room"", 0.05859375]]",no direction,,0,
+14:09:29,unknown,0.482,?,,-32.5,"[[""Speech"", 0.95703125], [""small room"", 0.04296875]]",no direction,,0,
+14:09:34,unknown,0.471,?,,-48.5,"[[""Speech"", 0.95703125], [""small room"", 0.04296875]]",no direction,,0,
+14:09:40,unknown,0.597,?,,-31.2,"[[""Speech"", 0.95703125], [""small room"", 0.01953125]]",no direction,,0,
+14:09:45,unknown,0.500,?,,-53.0,"[[""Speech"", 0.984375], [""small room"", 0.01953125]]",no direction,,0,
+14:09:50,unknown,0.380,?,,-33.2,"[[""Speech"", 0.91796875], [""small room"", 0.03125]]",no direction,,0,
+14:09:55,unknown,0.393,?,,-21.7,"[[""Speech"", 0.33203125], [""Music"", 0.1484375]]",no direction,,0,
+14:10:01,unknown,0.611,?,,-50.1,"[[""Speech"", 0.66796875], [""Hands"", 0.05859375]]",no direction,,0,
+14:10:06,unknown,0.669,?,,-38.0,"[[""Speech"", 0.8515625], [""small room"", 0.05859375]]",no direction,,0,
+14:10:11,unknown,0.371,?,,-16.7,"[[""Speech"", 0.91796875], [""small room"", 0.015625]]",no direction,,0,
+14:10:16,unknown,0.627,?,,-31.7,"[[""Speech"", 0.890625], [""Dog"", 0.5]]",no direction,,0,
+14:10:22,unknown,0.582,?,,-41.3,"[[""Speech"", 0.66796875], [""small room"", 0.1484375]]",no direction,,0,
+14:10:27,unknown,0.718,?,,-51.3,"[[""Speech"", 0.5859375], [""Dog"", 0.26171875]]",no direction,,0,
+14:10:32,unknown,0.606,?,,-34.7,"[[""Speech"", 0.94140625], [""small room"", 0.03125]]",no direction,,0,
+14:10:38,unknown,0.382,?,,-49.0,"[[""Speech"", 0.94140625], [""Dog"", 0.08203125]]",no direction,,0,
+14:10:43,unknown,0.536,?,,-19.9,"[[""Speech"", 0.33203125], [""Beatboxing"", 0.33203125]]",no direction,,0,
+14:10:48,unknown,0.541,?,,-42.3,"[[""Speech"", 0.890625], [""small room"", 0.08203125]]",no direction,,0,
+14:10:53,unknown,0.790,?,,-29.8,"[[""Speech"", 0.73828125], [""Door"", 0.08203125]]",no direction,,0,
+14:10:59,unknown,0.563,?,,-34.6,"[[""Dog"", 0.5], [""pets"", 0.5]]",no direction,,0,
+14:11:04,unknown,0.654,?,,-50.4,"[[""small room"", 0.19921875], [""Dog"", 0.19921875]]",no direction,,0,
+14:11:09,unknown,0.584,?,,-34.9,"[[""Speech"", 0.80078125], [""small room"", 0.05859375]]",no direction,,0,
+14:11:15,unknown,0.485,?,,-28.1,"[[""Speech"", 0.95703125], [""small room"", 0.03125]]",no direction,,0,
+14:11:20,unknown,0.404,?,,-26.0,"[[""Speech"", 0.96875], [""monologue"", 0.05859375]]",no direction,,0,
+14:11:25,unknown,0.407,?,,-21.3,"[[""Speech"", 0.96875], [""small room"", 0.03125]]",no direction,,0,
+14:11:30,unknown,0.773,?,,-43.6,"[[""Speech"", 0.1484375], [""Animal"", 0.109375]]",no direction,,0,
+14:11:36,unknown,0.352,?,,-38.7,"[[""Speech"", 0.91796875], [""small room"", 0.04296875]]",no direction,,0,
+14:11:41,unknown,0.466,?,,-50.2,"[[""Speech"", 0.5], [""Animal"", 0.1484375]]",no direction,,0,
+14:11:46,unknown,0.429,?,,-23.8,"[[""Speech"", 0.91796875], [""Music"", 0.03125]]",no direction,,0,
+14:11:52,unknown,0.399,?,,-11.8,"[[""Speech"", 0.96875], [""small room"", 0.01953125]]",no direction,,0,
+14:11:57,unknown,0.468,?,,-26.6,"[[""Speech"", 0.80078125], [""monologue"", 0.03125]]",no direction,,0,
+14:12:02,unknown,0.453,?,,-18.1,"[[""Speech"", 0.95703125], [""Music"", 0.05859375]]",no direction,,0,
+14:12:07,unknown,0.540,?,,-29.7,"[[""Speech"", 0.91796875], [""Dog"", 0.05859375]]",no direction,,0,
+14:12:13,unknown,0.338,?,,-43.7,"[[""Speech"", 0.984375], [""small room"", 0.01953125]]",no direction,,0,
+14:12:18,unknown,0.626,?,,-29.3,"[[""Speech"", 0.73828125], [""small room"", 0.05859375]]",no direction,,0,
+14:12:23,unknown,0.539,?,,-31.6,"[[""Speech"", 0.4140625], [""small room"", 0.08203125]]",no direction,,0,
+14:12:29,unknown,0.449,?,,-45.7,"[[""Speech"", 0.66796875], [""Bathtub (filling or washing)"", 0.4140625]]",no direction,,0,
+14:12:34,unknown,0.453,?,,-18.4,"[[""Speech"", 0.91796875], [""small room"", 0.01953125]]",no direction,,0,
+14:12:39,unknown,0.537,?,,-25.7,"[[""Speech"", 0.91796875], [""small room"", 0.08203125]]",no direction,,0,
+14:12:45,unknown,0.616,?,,-44.5,"[[""Speech"", 0.8515625], [""Dog"", 0.109375]]",no direction,,0,
+14:12:50,unknown,0.435,?,,-36.7,"[[""Speech"", 0.19921875], [""Music"", 0.19921875]]",no direction,,0,
+14:12:55,unknown,0.605,?,,-37.7,"[[""Speech"", 0.80078125], [""small room"", 0.05859375]]",no direction,,0,
+14:13:00,unknown,0.664,?,,-23.3,"[[""Speech"", 0.66796875], [""small room"", 0.08203125]]",no direction,,0,
+14:13:06,unknown,0.759,?,,-34.3,"[[""Speech"", 0.4140625], [""Beatboxing"", 0.109375]]",no direction,,0,
+14:13:11,unknown,0.602,?,,-35.1,"[[""Speech"", 0.33203125], [""Beatboxing"", 0.08203125]]",no direction,,0,
+14:13:16,unknown,0.784,?,,-54.0,"[[""Speech"", 0.4140625], [""Door"", 0.26171875]]",no direction,,0,
+14:13:22,unknown,0.614,?,,-23.5,"[[""Speech"", 0.5], [""small room"", 0.08203125]]",no direction,,0,
+14:13:27,unknown,0.508,?,,-31.7,"[[""Speech"", 0.109375], [""Laughter"", 0.08203125]]",no direction,,0,
+14:13:32,unknown,0.737,?,,-28.4,"[[""Speech"", 0.33203125], [""pets"", 0.19921875]]",no direction,,0,
+14:13:37,unknown,0.677,?,,-42.3,"[[""Speech"", 0.5], [""Beatboxing"", 0.5]]",no direction,,0,
+14:13:43,unknown,0.612,?,,-50.2,"[[""Speech"", 0.4140625], [""Beatboxing"", 0.33203125]]",no direction,,0,
+14:13:48,unknown,0.702,?,,-27.5,"[[""Beatboxing"", 0.33203125], [""and pans"", 0.109375]]",no direction,,0,
+14:13:53,unknown,0.703,?,,-40.0,"[[""Speech"", 0.5859375], [""pets"", 0.1484375]]",no direction,,0,
+14:13:59,unknown,0.452,?,,-54.4,"[[""Animal"", 0.66796875], [""Dog"", 0.5859375]]",no direction,,0,
+14:14:04,unknown,0.590,?,,-35.7,"[[""Speech"", 0.33203125], [""small room"", 0.109375]]",no direction,,0,
+14:14:09,unknown,0.643,?,,-43.4,"[[""Speech"", 0.94140625], [""large room or hall"", 0.01953125]]",no direction,,0,
+14:14:14,unknown,0.378,?,,-22.6,"[[""Speech"", 0.95703125], [""chortle"", 0.01953125]]",no direction,,0,
+14:14:20,unknown,0.497,?,,-30.3,"[[""Speech"", 0.26171875], [""Music"", 0.109375]]",no direction,,0,
+14:14:25,unknown,0.396,?,,-32.7,"[[""Speech"", 0.5859375], [""Gargling"", 0.5]]",no direction,,0,
+14:14:30,unknown,0.507,?,,-24.3,"[[""Speech"", 0.5859375], [""Animal"", 0.5]]",no direction,,0,
+14:14:36,unknown,0.724,?,,-27.4,"[[""Speech"", 0.33203125], [""Dog"", 0.26171875]]",no direction,,0,
+14:14:41,unknown,0.740,?,,-18.8,"[[""Speech"", 0.33203125], [""small room"", 0.109375]]",no direction,,0,
+14:14:46,unknown,0.499,?,,-44.8,"[[""Dog"", 0.26171875], [""pets"", 0.26171875]]",no direction,,0,
+14:14:51,unknown,0.690,?,,-47.7,"[[""Speech"", 0.33203125], [""small room"", 0.109375]]",no direction,,0,
+14:14:57,unknown,0.383,?,,-50.8,"[[""Speech"", 0.80078125], [""small room"", 0.05859375]]",no direction,,0,
+14:15:02,unknown,0.432,?,,-19.3,"[[""Speech"", 0.91796875], [""small room"", 0.03125]]",no direction,,0,
+14:15:07,unknown,0.549,?,,-21.2,"[[""Speech"", 0.73828125], [""small room"", 0.04296875]]",no direction,,0,
+14:15:13,unknown,0.522,?,,-41.7,"[[""tigers)"", 0.26171875], [""Dog"", 0.26171875]]",no direction,,0,
+14:15:18,unknown,0.508,?,,-44.4,"[[""Speech"", 0.95703125], [""Conversation"", 0.01953125]]",no direction,,0,
+14:15:23,unknown,0.653,?,,-21.9,"[[""Speech"", 0.5859375], [""small room"", 0.05859375]]",no direction,,0,
+14:15:28,unknown,0.503,?,,-47.7,"[[""Speech"", 0.26171875], [""small room"", 0.05859375]]",no direction,,0,
+14:15:34,unknown,0.635,?,,-35.0,"[[""Speech"", 0.91796875], [""Dog"", 0.19921875]]",no direction,,0,
+14:15:39,unknown,0.705,?,,-29.8,"[[""Beatboxing"", 0.5], [""Speech"", 0.26171875]]",no direction,,0,
+14:15:44,unknown,0.576,?,,-24.2,"[[""Speech"", 0.1484375], [""Animal"", 0.109375]]",no direction,,0,
+14:15:50,unknown,0.773,?,,-39.0,"[[""smack"", 0.26171875], [""Music"", 0.26171875]]",no direction,,0,
+14:15:55,unknown,0.504,?,,-39.9,"[[""Speech"", 0.19921875], [""Pig"", 0.1484375]]",no direction,,0,
+14:16:00,unknown,0.471,?,,-15.2,"[[""Beatboxing"", 0.5], [""Speech"", 0.1484375]]",no direction,,0,
+14:16:05,unknown,0.723,?,,-16.3,"[[""Speech"", 0.95703125], [""small room"", 0.08203125]]",no direction,,0,
+14:16:11,unknown,0.700,?,,-36.1,"[[""Speech"", 0.73828125], [""pets"", 0.1484375]]",no direction,,0,
+14:16:16,doorbell,0.862,front,115,-44.1,,learned place,,0,
+14:16:21,unknown,0.487,?,,-14.0,"[[""tigers)"", 0.4140625], [""Roar"", 0.33203125]]",no direction,,0,
+14:16:27,unknown,0.738,?,,-33.6,"[[""Speech"", 0.66796875], [""Dog"", 0.08203125]]",no direction,,0,
+14:16:32,unknown,0.628,?,,-48.8,"[[""pets"", 0.33203125], [""Dog"", 0.33203125]]",no direction,,0,
+14:16:37,doorbell,0.806,front,115,-24.3,,learned place,,0,
+14:16:42,unknown,0.696,?,,-31.3,"[[""Music"", 0.08203125], [""Speech"", 0.05859375]]",no direction,,0,
+14:16:48,unknown,0.454,?,,-24.2,"[[""Speech"", 0.80078125], [""Music"", 0.1484375]]",no direction,,0,
+14:16:53,unknown,0.541,?,,-37.2,"[[""Speech"", 0.80078125], [""small room"", 0.01953125]]",no direction,,0,
+14:16:58,unknown,0.638,?,,-21.9,"[[""Speech"", 0.5859375], [""small room"", 0.109375]]",no direction,,0,
+14:17:04,unknown,0.548,?,,-20.4,"[[""Speech"", 0.73828125], [""Animal"", 0.19921875]]",no direction,,0,
+14:17:09,unknown,0.468,?,,-32.2,"[[""Speech"", 0.26171875], [""Beatboxing"", 0.08203125]]",no direction,,0,
+14:17:14,unknown,0.484,?,,-26.7,"[[""Speech"", 0.73828125], [""small room"", 0.04296875]]",no direction,,0,
+14:17:19,unknown,0.579,?,,-36.1,"[[""Speech"", 0.984375], [""small room"", 0.08203125]]",no direction,,0,
+14:17:25,unknown,0.755,?,,-40.2,"[[""Pig"", 0.5], [""Animal"", 0.33203125]]",no direction,,0,
+14:17:30,unknown,0.754,?,,-39.1,"[[""small room"", 0.1484375], [""Speech"", 0.109375]]",no direction,,0,
+14:17:35,unknown,0.340,?,,-35.3,"[[""Speech"", 0.33203125], [""Pig"", 0.109375]]",no direction,,0,
+14:17:41,unknown,0.418,?,,-38.8,"[[""Speech"", 0.98046875], [""small room"", 0.04296875]]",no direction,,0,
+14:17:46,unknown,0.705,?,,-22.9,"[[""Speech"", 0.5], [""Bathtub (filling or washing)"", 0.19921875]]",no direction,,0,
+14:17:51,unknown,0.557,?,,-40.2,"[[""Speech"", 0.66796875], [""small room"", 0.05859375]]",no direction,,0,
+14:17:56,unknown,0.740,?,,-44.7,"[[""Speech"", 0.73828125], [""Whispering"", 0.19921875]]",no direction,,0,
+14:18:02,unknown,0.450,?,,-50.0,"[[""Dog"", 0.4140625], [""pets"", 0.33203125]]",no direction,,0,
+14:18:07,unknown,0.604,?,,-32.8,"[[""Animal"", 0.33203125], [""working animals"", 0.26171875]]",no direction,,0,
+14:18:12,unknown,0.570,?,,-35.3,"[[""Speech"", 0.8515625], [""Dog"", 0.1484375]]",no direction,,0,
+14:18:18,unknown,0.536,?,,-24.8,"[[""small room"", 0.109375], [""Door"", 0.109375]]",no direction,,0,
+14:18:23,unknown,0.636,?,,-32.4,"[[""Speech"", 0.890625], [""small room"", 0.04296875]]",no direction,,0,
+14:18:28,unknown,0.478,?,,-11.3,"[[""Speech"", 0.8515625], [""Animal"", 0.05859375]]",no direction,,0,
+14:18:33,unknown,0.392,?,,-27.7,"[[""Speech"", 0.96875], [""Music"", 0.03125]]",no direction,,0,
+14:18:39,unknown,0.459,?,,-33.4,"[[""Speech"", 0.98046875], [""monologue"", 0.01171875]]",no direction,,0,
+14:18:44,doorbell,0.832,front,115,-28.2,,learned place,,0,
+14:18:49,unknown,0.489,?,,-54.0,"[[""Speech"", 0.73828125], [""Dog"", 0.4140625]]",no direction,,0,
+14:18:55,unknown,0.420,?,,-22.4,"[[""Speech"", 0.95703125], [""Insect"", 0.05859375]]",no direction,,0,
+14:19:00,unknown,0.356,?,,-9.1,"[[""Speech"", 0.984375], [""small room"", 0.01171875]]",no direction,,0,
+14:19:05,unknown,0.761,?,,-49.7,"[[""Beatboxing"", 0.26171875], [""Door"", 0.19921875]]",no direction,,0,
+14:19:10,unknown,0.387,?,,-23.1,"[[""Speech"", 0.98046875], [""Music"", 0.04296875]]",no direction,,0,
+14:19:16,unknown,0.470,?,,-42.2,"[[""Speech"", 0.890625], [""small room"", 0.01953125]]",no direction,,0,
+14:20:16,unknown,0.374,front,115,-22.5,"[[""Speech"", 0.984375], [""small room"", 0.01953125]]",heard,115,20,6
+14:21:03,unknown,0.724,right,137,-30.0,"[[""Speech"", 0.96875], [""Bathtub (filling or washing)"", 0.04296875]]",heard,137,9,0
+14:21:12,unknown,0.453,right,134,-28.7,"[[""Speech"", 0.984375], [""small room"", 0.015625]]",heard,134,6,0
+14:21:20,unknown,0.734,front,93,-33.5,"[[""Speech"", 0.5859375], [""Beatboxing"", 0.1484375]]",heard,93,7,0
+14:21:28,unknown,0.343,left,28,-21.3,"[[""Speech"", 0.984375], [""monologue"", 0.015625]]",heard,28,8,4
+14:36:15,unknown,0.414,front,87,-46.7,"[[""Speech"", 0.9921875], [""monologue"", 0.01953125]]",heard,87,14,1
+14:48:46,unknown,0.560,left,46,-19.7,"[[""Speech"", 0.80078125], [""small room"", 0.109375]]",heard,46,6,0
+14:52:25,unknown,0.518,left,49,-29.4,"[[""Speech"", 0.91796875], [""Hands"", 0.015625]]",heard,49,3,0
+14:54:17,unknown,0.512,front,104,-24.1,"[[""Speech"", 0.66796875], [""small room"", 0.04296875]]",heard,104,2,0
+14:54:25,unknown,0.498,front,93,-24.1,"[[""Dog"", 0.4140625], [""pets"", 0.4140625]]",heard,93,2,0
+14:55:02,unknown,0.416,right,128,-26.1,"[[""Speech"", 0.890625], [""Pig"", 0.015625]]",heard,128,13,0
+14:55:11,unknown,0.591,front,94,-34.3,"[[""Speech"", 0.95703125], [""small room"", 0.04296875]]","heard, unsure",94,0,0
+14:55:30,unknown,0.557,front,77,-22.9,"[[""Speech"", 0.8515625], [""small room"", 0.03125]]",heard,77,4,0
+14:55:39,unknown,0.459,front,87,-20.9,"[[""Speech"", 0.98046875], [""monologue"", 0.01171875]]",heard,87,9,1
+14:55:47,unknown,0.423,front,71,-19.2,"[[""Speech"", 0.73828125], [""monologue"", 0.03125]]",heard,71,10,3
+14:55:56,unknown,0.392,front,79,-21.0,"[[""Speech"", 0.984375], [""small room"", 0.01953125]]",heard,79,10,5
+14:56:04,unknown,0.621,right,133,-17.2,"[[""Speech"", 0.96875], [""monologue"", 0.01953125]]",heard,133,13,0
+15:00:57,unknown,0.420,front,62,-13.8,"[[""Speech"", 0.98046875], [""small room"", 0.04296875]]",heard,62,7,15
+15:01:07,unknown,0.642,front,64,-14.4,"[[""Speech"", 0.94140625], [""small room"", 0.03125]]",heard,64,5,0
+15:01:15,unknown,0.607,left,46,-18.4,"[[""Speech"", 0.984375], [""small room"", 0.01953125]]",heard,46,21,4
+15:01:25,unknown,0.640,front,63,-19.2,"[[""Speech"", 0.80078125], [""small room"", 0.05859375]]",heard,63,4,0
+15:01:38,unknown,0.660,front,65,-24.9,"[[""Speech"", 0.8515625], [""Typing"", 0.109375]]",heard,65,20,2
+15:01:48,unknown,0.340,front,80,-30.9,"[[""Speech"", 0.5859375], [""Music"", 0.08203125]]",heard,80,11,6
+15:01:57,unknown,0.388,left,59,-24.0,"[[""Speech"", 0.91796875], [""small room"", 0.03125]]",heard,59,18,1
+15:02:05,unknown,0.466,left,52,-23.2,"[[""Speech"", 0.95703125], [""Laughter"", 0.03125]]",heard,52,18,3
+15:02:17,unknown,0.468,left,34,-15.4,"[[""Speech"", 0.91796875], [""Beatboxing"", 0.1484375]]",heard,34,7,0
+15:02:27,unknown,0.468,front,71,-22.9,"[[""Speech"", 0.94140625], [""small room"", 0.03125]]",heard,71,19,5
+15:04:16,unknown,0.453,front,97,-23.0,"[[""Speech"", 0.95703125], [""Music"", 0.03125]]",heard,97,15,3
+15:04:25,unknown,0.445,front,89,-21.0,"[[""Speech"", 0.96875], [""small room"", 0.01171875]]",heard,89,14,3
+15:04:36,unknown,0.394,front,68,-20.8,"[[""Speech"", 0.984375], [""monologue"", 0.015625]]","heard, unsure",68,7,21
+15:04:45,unknown,0.369,left,36,-28.9,"[[""Speech"", 0.984375], [""Conversation"", 0.01953125]]",heard,36,8,1
+15:04:55,unknown,0.630,front,85,-29.3,"[[""Speech"", 0.95703125], [""small room"", 0.01953125]]",heard,85,8,8
+15:05:04,unknown,0.642,front,99,-27.7,"[[""Speech"", 0.66796875], [""Music"", 0.08203125]]",heard,99,8,1
+15:05:13,unknown,0.425,front,81,-20.5,"[[""Speech"", 0.73828125], [""Guitar"", 0.109375]]",heard,81,17,2
+15:11:40,unknown,0.391,right,124,-28.8,"[[""Speech"", 0.890625], [""Chant"", 0.03125]]",heard,124,17,1
+15:11:49,unknown,0.464,front,90,-25.1,"[[""Speech"", 0.984375], [""small room"", 0.01953125]]",heard,90,8,1
+15:11:58,unknown,0.666,front,91,-34.6,"[[""Music"", 0.80078125], [""Speech"", 0.19921875]]",heard,91,18,1
+15:12:07,unknown,0.773,right,134,-30.3,"[[""Music"", 0.66796875], [""Doorbell"", 0.19921875]]",heard,134,19,3
+15:12:15,unknown,0.577,front,91,-25.5,"[[""Bathtub (filling or washing)"", 0.33203125], [""Liquid"", 0.109375]]",heard,91,20,1
+15:12:24,unknown,0.607,front,100,-31.8,"[[""Fowl"", 0.26171875], [""Typing"", 0.26171875]]",heard,100,4,2
+15:12:33,unknown,0.545,front,90,-34.0,"[[""Speech"", 0.96875], [""small room"", 0.03125]]",heard,90,2,0
+15:12:43,unknown,0.674,front,109,-35.9,"[[""Speech"", 0.95703125], [""small room"", 0.04296875]]",heard,109,10,4
+15:12:52,unknown,0.660,front,96,-36.2,"[[""Speech"", 0.80078125], [""Dog"", 0.19921875]]",heard,96,2,0
+15:13:01,unknown,0.415,front,92,-33.2,"[[""Speech"", 0.984375], [""small room"", 0.0078125]]",heard,92,4,1
+15:13:10,unknown,0.561,front,96,-34.0,"[[""Speech"", 0.8515625], [""small room"", 0.05859375]]",heard,96,3,0
+15:13:19,unknown,0.364,front,109,-33.5,"[[""Speech"", 0.98046875], [""small room"", 0.01953125]]","heard, unsure",109,0,0
+15:13:28,unknown,0.416,front,93,-33.6,"[[""Speech"", 0.95703125], [""small room"", 0.04296875]]",heard,93,12,1
+15:13:37,unknown,0.399,left,50,-33.5,"[[""Animal"", 0.5], [""Speech"", 0.4140625]]","heard, unsure",50,0,0
+15:13:46,unknown,0.395,front,80,-29.6,"[[""Speech"", 0.91796875], [""small room"", 0.03125]]",heard,80,7,0
+15:13:54,unknown,0.557,front,98,-31.5,"[[""Speech"", 0.4140625], [""Beatboxing"", 0.05859375]]",heard,98,13,2
+15:14:04,unknown,0.783,front,100,-26.4,"[[""Speech"", 0.5859375], [""small room"", 0.08203125]]",heard,100,4,15
+15:15:03,unknown,0.649,front,87,-16.5,"[[""Speech"", 0.96875], [""monologue"", 0.015625]]",heard,87,8,0
+15:15:12,knock,0.806,right,170,-27.5,,its place,94,10,4
+15:15:21,unknown,0.567,front,89,-29.9,"[[""Speech"", 0.890625], [""Music"", 0.109375]]",heard,89,17,0
+15:15:29,unknown,0.563,front,91,-15.1,"[[""Speech"", 0.984375], [""Speech synthesizer"", 0.05859375]]",heard,91,9,0
+15:15:38,unknown,0.744,right,122,-31.6,"[[""Music"", 0.890625], [""Glockenspiel"", 0.1484375]]",heard,122,19,0
+15:15:47,unknown,0.612,front,93,-21.5,"[[""Speech"", 0.96875], [""small room"", 0.01953125]]",heard,93,8,1
+15:15:56,unknown,0.423,front,92,-29.6,"[[""Speech"", 0.98828125], [""monologue"", 0.01171875]]",heard,92,12,1
+15:16:05,unknown,0.771,front,64,-33.1,"[[""Speech"", 0.890625], [""Laughter"", 0.109375]]","heard, unsure",64,0,0
+15:16:13,unknown,0.751,front,90,-34.5,"[[""Speech"", 0.98046875], [""small room"", 0.03125]]",heard,90,2,0
+15:16:22,unknown,0.516,front,84,-32.9,"[[""Speech"", 0.98046875], [""small room"", 0.01953125]]",heard,84,7,0
+15:16:31,unknown,0.645,right,140,-32.1,"[[""Speech"", 0.73828125], [""small room"", 0.109375]]",heard,140,5,0
+15:16:40,unknown,0.502,front,91,-24.3,"[[""Speech"", 0.99609375], [""monologue"", 0.01953125]]",heard,91,21,1
+15:16:49,unknown,0.600,front,102,-36.9,"[[""Speech"", 0.98828125], [""small room"", 0.01953125]]",heard,102,4,0
+15:16:58,doorbell,0.849,left,40,-32.0,,heard,40,2,0
+15:17:07,doorbell,0.822,front,92,-28.9,,heard,92,4,1
+15:17:15,doorbell,0.875,front,86,-29.1,,heard,86,5,1
+15:17:24,unknown,0.633,front,65,-22.5,"[[""Speech"", 0.1484375], [""Water"", 0.1484375]]",heard,65,2,0
+15:17:33,doorbell,0.828,front,90,-28.9,,heard,90,10,0
+15:17:41,unknown,0.665,front,91,-31.7,"[[""Speech"", 0.94140625], [""small room"", 0.08203125]]",heard,91,10,1
+15:17:50,doorbell,0.810,front,88,-35.3,,heard,88,11,7
+15:17:58,unknown,0.705,front,99,-30.6,"[[""Speech"", 0.8515625], [""small room"", 0.109375]]",heard,99,8,1
+15:18:08,unknown,0.724,right,149,-35.0,"[[""Speech"", 0.8515625], [""small room"", 0.109375]]",heard,149,7,3
+15:18:17,unknown,0.654,front,80,-36.1,"[[""Speech"", 0.73828125], [""Rub"", 0.19921875]]",heard,80,6,8
+15:18:27,knock,0.822,right,170,-38.8,,its place,62,16,3
+15:18:35,doorbell,0.816,front,90,-33.5,,heard,90,6,0
+15:18:44,unknown,0.733,front,109,-37.6,"[[""Speech"", 0.94140625], [""small room"", 0.109375]]",heard,109,2,0
+15:18:53,unknown,0.676,front,97,-38.3,"[[""Speech"", 0.80078125], [""Beatboxing"", 0.19921875]]",heard,97,11,8
+15:19:02,unknown,0.703,right,142,-38.8,"[[""Breathing"", 0.33203125], [""Animal"", 0.33203125]]",heard,142,12,0
+15:19:12,unknown,0.770,front,87,-40.7,"[[""Speech"", 0.890625], [""small room"", 0.03125]]",heard,87,4,1
+15:19:21,unknown,0.762,front,78,-41.3,"[[""Speech"", 0.80078125], [""small room"", 0.04296875]]",heard,78,4,0
+15:19:29,unknown,0.765,right,143,-37.4,"[[""Speech"", 0.4140625], [""Music"", 0.109375]]","heard, unsure",143,0,0
+15:19:38,doorbell,0.803,left,56,-40.5,,"heard, unsure",56,0,0
+15:19:47,unknown,0.551,front,90,-37.1,"[[""Whistling"", 0.19921875], [""Whistle"", 0.19921875]]","heard, unsure",90,0,0
+15:19:55,unknown,0.590,front,108,-28.7,"[[""Speech"", 0.4140625], [""Laughter"", 0.08203125]]",heard,108,15,4
+15:20:06,unknown,0.714,front,79,-39.8,"[[""Breathing"", 0.19921875], [""small room"", 0.1484375]]",heard,79,3,0
+15:20:15,unknown,0.702,front,107,-35.9,"[[""Speech"", 0.8515625], [""small room"", 0.03125]]",heard,107,11,4
+15:20:24,doorbell,0.871,front,92,-35.1,,"heard, unsure",92,0,0
+15:20:33,doorbell,0.821,left,31,-43.6,,heard,31,7,0
+15:20:42,unknown,0.729,left,53,-42.2,"[[""Speech"", 0.94140625], [""Music"", 0.08203125]]",heard,53,19,2
+15:20:50,unknown,0.538,front,93,-41.7,"[[""Speech"", 0.94140625], [""small room"", 0.03125]]",heard,93,20,1
+15:20:59,unknown,0.654,front,93,-38.8,"[[""Speech"", 0.890625], [""small room"", 0.015625]]",heard,93,19,1
+15:21:13,unknown,0.633,front,117,-30.6,"[[""Speech"", 0.96875], [""small room"", 0.01171875]]","heard, unsure",117,11,26
+15:21:22,unknown,0.599,right,143,-30.9,"[[""Speech"", 0.95703125], [""Music"", 0.04296875]]",heard,143,11,2
+15:21:32,doorbell,0.855,front,77,-32.6,,"heard, unsure",77,0,0
+15:21:41,unknown,0.546,front,64,-35.0,"[[""Speech"", 0.66796875], [""Roar"", 0.109375]]","heard, unsure",64,0,0
+15:21:51,unknown,0.551,right,128,-40.0,"[[""Speech"", 0.890625], [""small room"", 0.015625]]",heard,128,15,0
+15:22:00,unknown,0.758,front,88,-39.6,"[[""Speech"", 0.96875], [""monologue"", 0.01953125]]",heard,88,10,2
+15:22:09,unknown,0.586,front,64,-39.2,"[[""Animal"", 0.26171875], [""Speech"", 0.109375]]","heard, unsure",64,0,0
+15:22:18,unknown,0.681,front,64,-26.9,"[[""Music"", 0.73828125], [""Speech"", 0.05859375]]",heard,64,21,0
+15:22:27,knock,0.850,right,170,-39.2,,its place,150,2,0
+15:22:35,unknown,0.748,front,86,-39.1,"[[""Speech"", 0.5], [""Door"", 0.4140625]]",heard,86,2,0
+15:22:44,unknown,0.778,front,81,-30.9,"[[""Speech"", 0.890625], [""Door"", 0.08203125]]","heard, unsure",81,0,0
+15:22:53,doorbell,0.824,right,152,-37.5,,heard,152,8,1
+15:23:02,unknown,0.685,front,85,-27.1,"[[""Filing (rasp)"", 0.4140625], [""Rub"", 0.33203125]]",heard,85,2,0
+15:23:11,doorbell,0.848,front,88,-35.1,,"heard, unsure",88,0,0
+15:23:20,unknown,0.614,front,78,-35.2,"[[""Whistling"", 0.19921875], [""Speech"", 0.1484375]]",heard,78,6,0
+15:23:29,unknown,0.623,front,100,-21.2,"[[""Speech"", 0.890625], [""Music"", 0.109375]]",heard,100,14,2
+15:23:38,doorbell,0.822,front,87,-34.9,,heard,87,15,2
+15:23:47,unknown,0.516,front,98,-22.4,"[[""Speech"", 0.98046875], [""small room"", 0.0078125]]",heard,98,15,1
+15:23:56,unknown,0.781,front,77,-38.8,"[[""Speech"", 0.98046875], [""small room"", 0.015625]]",heard,77,4,0
+15:24:05,unknown,0.589,front,94,-18.2,"[[""Speech"", 0.984375], [""small room"", 0.03125]]",heard,94,3,0
+15:24:14,unknown,0.763,front,66,-35.9,"[[""Speech"", 0.66796875], [""Snoring"", 0.08203125]]","heard, unsure",66,0,0
+15:24:23,unknown,0.717,right,129,-30.9,"[[""Speech"", 0.91796875], [""Door"", 0.109375]]",heard,129,8,1
+15:24:32,unknown,0.777,front,91,-31.2,"[[""Door"", 0.26171875], [""Speech"", 0.19921875]]","heard, unsure",91,1,14
+15:24:42,unknown,0.773,front,89,-27.0,"[[""Speech"", 0.98046875], [""small room"", 0.015625]]",heard,89,8,3
+15:24:57,unknown,0.767,front,78,-24.8,"[[""eructation"", 0.80078125], [""Speech"", 0.66796875]]",heard,78,7,0
+15:25:09,unknown,0.624,front,95,-30.0,"[[""Speech"", 0.5859375], [""Music"", 0.1484375]]",heard,95,19,4
+15:26:32,unknown,0.582,front,92,-38.5,"[[""Speech"", 0.80078125], [""small room"", 0.05859375]]",heard,92,7,2
+15:28:10,unknown,0.722,front,85,-23.7,"[[""Speech"", 0.95703125], [""dove"", 0.015625]]",heard,85,14,1
+15:28:19,unknown,0.738,front,85,-29.1,"[[""Speech"", 0.95703125], [""small room"", 0.04296875]]",heard,85,6,2
+15:57:19,unknown,0.694,front,79,-21.5,"[[""Speech"", 0.5], [""Bird"", 0.19921875]]","heard, unsure",79,0,0
+15:57:49,unknown,0.771,front,83,-18.5,"[[""Speech"", 0.91796875], [""Animal"", 0.08203125]]",heard,83,4,2
+15:57:58,unknown,0.704,left,50,-21.4,"[[""Speech"", 0.73828125], [""Music"", 0.05859375]]","heard, unsure",50,0,0
+16:01:05,unknown,0.698,right,128,-34.5,"[[""Speech"", 0.95703125], [""small room"", 0.03125]]",heard,128,4,1
+16:01:14,unknown,0.676,front,113,-37.0,"[[""Speech"", 0.91796875], [""small room"", 0.109375]]",heard,113,7,1
+16:01:22,doorbell,0.823,left,58,-33.0,,heard,58,4,19
+16:01:32,unknown,0.660,front,100,-40.7,"[[""Speech"", 0.73828125], [""small room"", 0.03125]]","heard, unsure",100,11,32
+16:01:41,unknown,0.689,front,104,-34.8,"[[""Speech"", 0.98046875], [""small room"", 0.03125]]",heard,104,6,0
+16:01:50,unknown,0.747,left,39,-31.1,"[[""Speech"", 0.96875], [""small room"", 0.03125]]",heard,39,13,1
+16:01:59,unknown,0.582,right,131,-30.7,"[[""Speech"", 0.96875], [""monologue"", 0.01171875]]",heard,131,18,0
+16:02:07,unknown,0.428,right,123,-30.4,"[[""Speech"", 0.98046875], [""small room"", 0.0078125]]",heard,123,15,0
+16:02:16,unknown,0.727,right,124,-12.3,"[[""Speech"", 0.984375], [""Beatboxing"", 0.05859375]]",heard,124,16,0
+16:02:25,unknown,0.785,left,42,-17.1,"[[""Speech"", 0.98046875], [""monologue"", 0.03125]]",heard,42,7,0
+16:02:34,unknown,0.670,front,91,-37.2,"[[""Speech"", 0.98046875], [""small room"", 0.015625]]",heard,91,14,1
+16:06:34,unknown,0.649,front,101,-22.1,"[[""Speech"", 0.94140625], [""small room"", 0.08203125]]",heard,101,2,0
+16:06:55,doorbell,0.843,right,133,-31.3,,heard,133,9,1
+16:07:04,unknown,0.493,front,74,-12.4,"[[""Speech"", 0.984375], [""small room"", 0.04296875]]",heard,74,15,2
+16:07:13,unknown,0.749,front,104,-35.7,"[[""Speech"", 0.98046875], [""small room"", 0.03125]]",heard,104,4,0
+16:07:22,doorbell,0.890,left,33,-32.4,,heard,33,9,3
+16:07:30,unknown,0.633,front,80,-29.9,"[[""Speech"", 0.96875], [""monologue"", 0.03125]]",heard,80,8,2
+16:07:39,unknown,0.780,front,91,-23.7,"[[""Speech"", 0.8515625], [""small room"", 0.03125]]",heard,91,14,1
+16:07:48,unknown,0.713,front,104,-17.5,"[[""Speech"", 0.984375], [""monologue"", 0.03125]]",heard,104,13,1
+16:07:56,doorbell,0.836,front,91,-34.8,,heard,91,4,1
+16:09:26,unknown,0.634,front,112,-14.6,"[[""Speech"", 0.94140625], [""Plucked string instrument"", 0.01171875]]",heard,112,10,0
+16:09:35,doorbell,0.805,front,80,-24.8,,"heard, unsure",80,13,31
+16:09:47,unknown,0.669,front,97,-24.5,"[[""Speech"", 0.96875], [""Typing"", 0.04296875]]",heard,97,10,1
+16:09:57,unknown,0.788,front,97,-31.4,"[[""Speech"", 0.95703125], [""small room"", 0.03125]]",heard,97,6,0
+16:10:06,unknown,0.698,front,70,-27.3,"[[""Speech"", 0.94140625], [""small room"", 0.015625]]","heard, unsure",70,16,24
+16:10:16,doorbell,0.838,front,70,-33.8,,heard,70,14,5
+16:10:24,unknown,0.774,front,93,-28.1,"[[""Speech"", 0.8515625], [""small room"", 0.05859375]]",heard,93,8,9
+16:10:34,unknown,0.715,front,63,-35.3,"[[""Speech"", 0.890625], [""small room"", 0.04296875]]",heard,63,15,6
+16:10:44,unknown,0.604,front,84,-30.8,"[[""Speech"", 0.94140625], [""pets"", 0.05859375]]",heard,84,2,0
+16:10:52,unknown,0.748,right,130,-28.5,"[[""Speech"", 0.95703125], [""small room"", 0.01171875]]",heard,130,11,1
+16:11:03,unknown,0.778,front,99,-25.9,"[[""Speech"", 0.984375], [""small room"", 0.03125]]",heard,99,10,2
+16:11:12,unknown,0.675,front,80,-34.7,"[[""Speech"", 0.66796875], [""Groan"", 0.05859375]]",heard,80,10,5
+16:11:21,unknown,0.770,right,127,-34.0,"[[""Speech"", 0.984375], [""small room"", 0.05859375]]",heard,127,9,1
+16:11:30,unknown,0.698,front,86,-32.3,"[[""Speech"", 0.8515625], [""small room"", 0.109375]]",heard,86,7,0
+16:11:39,unknown,0.480,left,29,-25.1,"[[""Speech"", 0.984375], [""monologue"", 0.04296875]]",heard,29,6,1
+16:11:48,unknown,0.748,right,141,-19.2,"[[""Speech"", 0.91796875], [""small room"", 0.05859375]]",heard,141,7,0
+16:11:57,unknown,0.737,right,130,-27.9,"[[""Speech"", 0.98046875], [""monologue"", 0.015625]]",heard,130,7,0
+16:12:07,doorbell,0.885,front,90,-35.7,,"heard, unsure",90,0,0
+16:12:16,unknown,0.643,front,115,-24.5,"[[""Speech"", 0.19921875], [""Music"", 0.01953125]]",heard,115,5,0
+16:12:25,unknown,0.754,front,114,-13.3,"[[""Speech"", 0.80078125], [""Music"", 0.03125]]",heard,114,7,1
+16:12:33,unknown,0.649,front,115,-17.9,"[[""Speech"", 0.96875], [""monologue"", 0.01171875]]",heard,115,13,1
+16:12:46,unknown,0.779,front,117,-33.6,"[[""Speech"", 0.984375], [""monologue"", 0.01171875]]",heard,117,5,1
+16:13:02,unknown,0.796,front,90,-24.8,"[[""Speech"", 0.91796875], [""small room"", 0.05859375]]",heard,90,3,0
+16:13:12,unknown,0.507,left,33,-28.5,"[[""Speech"", 0.95703125], [""monologue"", 0.03125]]",heard,33,18,0
+16:13:20,unknown,0.571,right,148,-27.3,"[[""Speech"", 0.95703125], [""small room"", 0.04296875]]",heard,148,17,6
+16:13:29,unknown,0.777,front,95,-25.2,"[[""Speech"", 0.96875], [""small room"", 0.01953125]]",heard,95,13,1
+16:13:38,unknown,0.773,front,110,-28.1,"[[""Speech"", 0.98046875], [""small room"", 0.01953125]]",heard,110,4,13
+16:14:37,unknown,0.794,front,77,-31.4,"[[""Speech"", 0.1484375], [""Beatboxing"", 0.05859375]]",heard,77,6,0
+16:14:46,unknown,0.755,left,53,-31.6,"[[""Doorbell"", 0.4140625], [""Ding-dong"", 0.19921875]]",heard,53,17,4
+16:14:55,unknown,0.740,front,80,-35.0,"[[""Music"", 0.4140625], [""Speech"", 0.19921875]]",heard,80,11,2
+16:15:04,unknown,0.763,front,89,-36.0,"[[""Speech"", 0.96875], [""smoke alarm"", 0.08203125]]",heard,89,4,1
+16:15:12,doorbell,0.826,left,38,-25.6,,heard,38,13,6
+16:15:24,unknown,0.640,left,47,-36.6,"[[""Speech"", 0.91796875], [""pets"", 0.109375]]",heard,47,18,3
+16:15:33,unknown,0.668,front,77,-36.4,"[[""Speech"", 0.66796875], [""Music"", 0.04296875]]","heard, unsure",77,0,0
+16:15:42,unknown,0.627,left,38,-27.5,"[[""Speech"", 0.8515625], [""Music"", 0.05859375]]",heard,38,17,3
+16:15:50,unknown,0.787,right,124,-21.7,"[[""Doorbell"", 0.80078125], [""Ding-dong"", 0.5]]",heard,124,21,18
+16:15:59,unknown,0.630,front,107,-34.1,"[[""Speech"", 0.91796875], [""small room"", 0.03125]]",heard,107,13,11
+16:16:08,unknown,0.640,left,52,-18.8,"[[""Speech"", 0.94140625], [""small room"", 0.03125]]",heard,52,12,0
+16:21:01,unknown,0.587,front,65,-8.8,"[[""Speech"", 0.80078125], [""Hands"", 0.73828125]]",heard,65,15,1
+16:21:10,doorbell,0.873,front,87,-25.1,,heard,87,9,3
+16:53:21,unknown,0.717,right,122,-32.5,"[[""Speech"", 0.73828125], [""small room"", 0.08203125]]","heard, unsure",122,0,0
+16:53:30,unknown,0.530,right,157,-34.5,"[[""Typing"", 0.73828125], [""Speech"", 0.5]]",heard,157,10,9
+16:53:41,unknown,0.658,front,104,-15.7,"[[""Speech"", 0.98828125], [""small room"", 0.03125]]",heard,104,12,2
+16:53:49,unknown,0.643,right,124,-42.5,"[[""Speech"", 0.98828125], [""Music"", 0.0078125]]",heard,124,14,1
+16:53:59,unknown,0.739,right,138,-37.4,"[[""Speech"", 0.95703125], [""small room"", 0.05859375]]","heard, unsure",138,0,0
+16:54:08,unknown,0.485,right,132,-33.3,"[[""Speech"", 0.98046875], [""monologue"", 0.05859375]]",heard,132,13,0
+16:54:17,unknown,0.635,front,85,-28.7,"[[""Speech"", 0.66796875], [""Laughter"", 0.1484375]]",heard,85,7,1
+16:54:26,unknown,0.619,right,129,-39.9,"[[""Speech"", 0.890625], [""small room"", 0.04296875]]",heard,129,5,0
+16:54:35,unknown,0.512,front,110,-25.6,"[[""Speech"", 0.98828125], [""Music"", 0.01953125]]",heard,110,15,3
+16:54:44,unknown,0.400,right,132,-25.9,"[[""Speech"", 0.98828125], [""monologue"", 0.05859375]]",heard,132,21,0
+16:58:04,doorbell,0.837,front,111,-34.6,,heard,111,3,0
+16:58:49,unknown,0.654,front,108,-24.4,"[[""Speech"", 0.94140625], [""Music"", 0.01171875]]",heard,108,12,1
+16:58:58,unknown,0.520,front,111,-28.6,"[[""Speech"", 0.96875], [""Conversation"", 0.01171875]]",heard,111,13,1
+16:59:10,unknown,0.676,left,55,-32.3,"[[""Speech"", 0.91796875], [""Guitar"", 0.01953125]]","heard, unsure",55,12,26
+16:59:20,unknown,0.746,front,90,-27.8,"[[""Speech"", 0.5859375], [""Music"", 0.01953125]]",heard,90,20,1
+00:03:11,doorbell,0.822,front,68,-32.2,,"heard, unsure",68,4,35
+00:03:37,unknown,0.631,right,154,-38.3,"[[""Animal"", 0.66796875], [""Dog"", 0.5]]",heard,154,4,2
+00:03:46,doorbell,0.332,right,129,-27.8,,heard,129,19,9
+00:06:16,doorbell,0.818,front,60,-38.3,,"heard, unsure",60,1,0
+00:06:25,unknown,0.700,front,68,-27.4,"[[""Door"", 0.33203125], [""Speech"", 0.26171875]]",heard,68,15,6
+00:06:39,knock,0.926,right,170,-11.4,,its place,63,12,28
+00:06:47,doorbell,0.332,right,144,-41.0,,heard,144,4,13
+00:06:58,knock,0.886,right,170,-36.5,,its place,30,7,0
+00:07:11,doorbell,0.871,front,90,-25.2,,heard,90,20,0
+00:07:37,unknown,0.508,right,127,-49.6,"[[""Silence"", 0.5859375], [""mastication"", 0.4140625]]","heard, unsure",127,0,0
+00:07:48,doorbell,0.861,front,88,-53.3,,"heard, unsure",88,0,0
+00:07:57,doorbell,0.829,right,129,-28.5,,heard,129,18,1
+09:24:53,unknown,0.605,front,92,-24.9,"[[""Music"", 0.33203125], [""Speech"", 0.26171875]]",heard,92,14,1
+09:25:30,unknown,0.704,right,152,-18.8,"[[""pets"", 0.5859375], [""Speech"", 0.5]]",heard,152,2,0
+09:26:04,unknown,0.573,left,33,-20.4,"[[""pets"", 0.5], [""Dog"", 0.4140625]]","heard, unsure",33,0,0
+09:26:19,doorbell,0.849,left,35,-35.7,,heard,35,21,1
+09:26:30,doorbell,0.862,left,37,-26.6,,heard,37,20,0
+09:32:17,unknown,0.772,front,92,-41.1,"[[""Snake"", 0.66796875], [""Rattle"", 0.5859375]]","heard, unsure",92,0,0
+09:32:26,doorbell,0.934,left,33,-26.2,,heard,33,20,0
+09:32:38,unknown,0.572,left,47,-38.1,"[[""Cap gun"", 0.5], [""gunfire"", 0.19921875]]","heard, unsure",47,0,0
+09:34:45,doorbell,0.829,right,140,-26.4,,heard,140,13,15
+09:34:57,unknown,0.676,right,146,-32.7,"[[""Music"", 0.4140625], [""Speech"", 0.26171875]]",heard,146,12,2
+09:35:05,unknown,0.660,front,90,-31.1,"[[""Music"", 0.4140625], [""Speech"", 0.08203125]]",heard,90,21,0
+09:38:24,doorbell,0.817,front,75,-24.7,,heard,75,7,2
+09:38:36,unknown,0.462,left,24,-34.3,"[[""Animal"", 0.19921875], [""Goat"", 0.109375]]",heard,24,4,5
+09:38:45,doorbell,0.832,front,69,-40.9,,"heard, unsure",69,0,0
+09:38:55,doorbell,0.882,front,78,-21.2,,heard,78,19,4
+09:39:06,doorbell,0.800,front,98,-27.6,,heard,98,20,3
+09:39:16,doorbell,0.849,left,52,-37.6,,"heard, unsure",52,0,0
+09:39:25,doorbell,0.862,right,147,-38.4,,heard,147,8,3
+09:39:39,doorbell,0.836,front,88,-19.1,,heard,88,21,0
+09:40:07,doorbell,0.803,right,121,-20.8,,"heard, unsure",121,4,43
+09:40:18,doorbell,0.824,front,75,-29.5,,heard,75,5,0
+09:40:26,doorbell,0.816,left,46,-35.7,,heard,46,7,0
+09:40:35,doorbell,0.852,front,85,-41.3,,heard,85,8,0
+09:40:50,doorbell,0.847,front,65,-38.9,,heard,65,10,13
+09:41:00,doorbell,0.829,right,133,-36.8,,heard,133,9,1
+09:42:49,knock,0.849,right,170,-24.5,,its place,105,2,0
+09:43:00,doorbell,0.895,front,83,-39.1,,"heard, unsure",83,21,43
+09:43:21,doorbell,0.836,left,32,-19.9,,heard,32,20,4
+09:45:02,doorbell,0.872,left,38,-19.3,,heard,38,18,11
+09:46:37,doorbell,0.813,front,115,-30.8,,heard,115,3,0
+09:56:34,doorbell,0.811,front,109,-22.4,,heard,109,2,0
+09:56:46,unknown,0.414,front,90,-27.6,"[[""Music"", 0.80078125], [""Ambient music"", 0.01953125]]",heard,90,13,2
+09:56:55,doorbell,0.842,front,82,-23.8,,heard,82,17,1
+09:57:04,doorbell,0.828,right,168,-23.4,,heard,168,19,2
+09:57:13,doorbell,0.811,front,73,-24.5,,heard,73,11,6
+10:05:41,doorbell,0.829,front,95,-34.1,,heard,95,9,0
+10:06:16,doorbell,0.810,front,106,-38.5,,heard,106,3,0
+10:06:31,doorbell,0.832,front,76,-39.4,,"heard, unsure",76,0,0
+10:06:51,doorbell,0.813,front,81,-39.4,,heard,81,7,0
+10:07:15,doorbell,0.827,front,74,-40.0,,heard,74,4,7
+10:07:29,unknown,0.575,right,166,-40.8,"[[""Snoring"", 0.73828125], [""Breathing"", 0.73828125]]",heard,166,8,0
+10:07:40,doorbell,0.836,front,76,-38.5,,"heard, unsure",76,0,12
+10:07:48,doorbell,0.816,front,64,-29.3,,"heard, unsure",64,0,0
+10:08:03,doorbell,0.887,front,83,-45.1,,heard,83,2,0
+10:08:15,unknown,0.771,left,44,-36.0,"[[""Door"", 0.1484375], [""small room"", 0.1484375]]","heard, unsure",44,0,0
+10:15:56,doorbell,0.854,right,121,-28.5,,"heard, unsure",121,4,53
+10:16:19,doorbell,0.824,front,62,-43.2,,heard,62,5,1
+10:16:30,unknown,0.587,right,148,-20.9,"[[""Chant"", 0.19921875], [""Mantra"", 0.1484375]]",heard,148,21,4
+10:16:40,doorbell,0.887,left,40,-39.8,,"heard, unsure",40,0,0
+10:16:52,doorbell,0.838,front,90,-35.9,,heard,90,8,0
+10:17:06,doorbell,0.838,front,90,-37.2,,heard,90,2,0
+10:17:18,doorbell,0.824,front,84,-42.8,,heard,84,4,1
+10:17:26,doorbell,0.834,front,65,-30.5,,heard,65,4,0
+10:17:35,doorbell,0.833,front,89,-36.9,,heard,89,2,0
+10:17:51,doorbell,0.890,left,35,-32.7,,heard,35,2,0
+10:18:17,doorbell,0.861,front,64,-33.2,,"heard, unsure",64,0,0
+10:18:31,doorbell,0.806,front,90,-30.0,,heard,90,3,0
+10:18:57,doorbell,0.806,left,55,-36.1,,heard,55,4,0
+10:26:44,doorbell,0.845,front,64,-29.7,,"heard, unsure",64,0,0
+10:26:53,unknown,0.770,right,147,-27.4,"[[""Music"", 0.5859375], [""Mallet percussion"", 0.26171875]]",heard,147,11,0
+11:02:03,unknown,0.721,right,130,-48.1,"[[""Rustling leaves"", 0.1484375], [""rural or natural"", 0.109375]]",heard,130,2,0
+11:02:12,unknown,0.735,right,127,-47.1,"[[""small room"", 0.26171875], [""Silence"", 0.109375]]",heard,127,7,0
+11:02:25,unknown,0.710,front,106,-46.4,"[[""Animal"", 0.1484375], [""Speech"", 0.109375]]",heard,106,12,8
+11:02:33,unknown,0.567,right,125,-49.1,"[[""Breathing"", 0.33203125], [""Snoring"", 0.26171875]]",heard,125,7,0
+11:02:42,unknown,0.763,right,133,-46.3,"[[""pawl"", 0.66796875], [""Gears"", 0.5859375]]",heard,133,21,1
+11:02:53,unknown,0.726,front,109,-36.4,"[[""Animal"", 0.5859375], [""pets"", 0.5]]",heard,109,4,0
+11:03:02,unknown,0.501,right,138,-41.3,"[[""Spray"", 0.5859375], [""Liquid"", 0.5]]","heard, unsure",138,1,0
+11:03:12,unknown,0.626,right,137,-49.1,"[[""mastication"", 0.4140625], [""Biting"", 0.26171875]]",heard,137,11,1
+11:03:30,unknown,0.600,right,127,-25.2,"[[""Drip"", 0.4140625], [""Liquid"", 0.33203125]]",heard,127,8,1
+11:03:39,unknown,0.706,right,143,-33.2,"[[""Animal"", 0.33203125], [""Dog"", 0.33203125]]",heard,143,10,0
+11:04:04,unknown,0.732,left,35,-48.5,"[[""pawl"", 0.33203125], [""Gears"", 0.26171875]]",heard,35,19,8
+11:04:19,knock,0.911,right,170,-43.8,,its place,91,4,0
+11:04:32,unknown,0.558,front,106,-51.3,"[[""Silence"", 0.5859375], [""Writing"", 0.4140625]]","heard, unsure",106,0,0
+11:08:33,unknown,0.777,left,27,-53.1,"[[""Silence"", 0.26171875], [""small room"", 0.19921875]]","heard, unsure",27,0,0
+11:10:24,doorbell,0.830,left,35,-32.5,,heard,35,2,0
+11:11:33,doorbell,0.805,left,34,-26.3,,"heard, unsure",34,1,0
+11:11:45,doorbell,0.862,front,96,-23.0,,heard,96,6,17
+11:12:05,unknown,0.708,front,118,-51.0,"[[""small room"", 0.26171875], [""Silence"", 0.1484375]]","heard, unsure",118,0,0
+11:12:18,doorbell,0.876,front,68,-52.0,,heard,68,8,2
+11:12:26,doorbell,0.817,left,51,-31.6,,heard,51,5,0
+11:12:36,doorbell,0.800,front,115,-34.4,,"heard, unsure",115,0,0
+11:13:11,doorbell,0.811,right,121,-33.3,,"heard, unsure",121,0,0
+11:13:20,knock,0.414,right,170,-42.0,,its place,91,9,0
+11:13:41,unknown,0.620,right,144,-49.7,"[[""faucet"", 0.66796875], [""Sink (filling or washing)"", 0.5859375]]","heard, unsure",144,0,0
+11:22:45,unknown,0.615,right,168,-53.9,"[[""Spray"", 0.33203125], [""Liquid"", 0.19921875]]",heard,168,7,0
+11:25:40,unknown,0.744,right,180,-54.1,"[[""Silence"", 0.5], [""small room"", 0.05859375]]","heard, unsure",180,0,0
+11:27:48,doorbell,0.974,?,,-10.1,,no direction,,0,
+11:29:06,unknown,0.683,front,86,-16.4,"[[""Wood"", 0.5], [""Speech"", 0.4140625]]",heard,86,4,0
+11:29:21,unknown,0.751,front,99,-36.7,"[[""small room"", 0.26171875], [""Writing"", 0.109375]]","heard, unsure",99,0,0
+11:29:31,doorbell,0.866,right,130,-33.0,,heard,130,7,0
+11:29:40,unknown,0.742,front,63,-44.4,"[[""small room"", 0.19921875], [""pets"", 0.1484375]]","heard, unsure",63,12,31
+11:29:50,unknown,0.750,right,151,-35.3,"[[""small room"", 0.19921875], [""Speech"", 0.1484375]]",heard,151,13,1
+11:29:59,doorbell,0.801,right,149,-47.2,,heard,149,2,0
+11:30:08,unknown,0.677,right,153,-42.6,"[[""Snort"", 0.1484375], [""Breathing"", 0.1484375]]",heard,153,15,3
+11:30:18,unknown,0.777,right,136,-48.0,"[[""Typing"", 0.33203125], [""Computer keyboard"", 0.33203125]]",heard,136,13,4
+11:30:27,unknown,0.704,right,141,-34.2,"[[""Typing"", 0.80078125], [""Typewriter"", 0.5859375]]",heard,141,2,0
+11:30:50,unknown,0.560,front,116,-32.4,"[[""Animal"", 0.19921875], [""pets"", 0.109375]]",heard,116,2,0
+11:30:59,unknown,0.797,right,131,-43.1,"[[""small room"", 0.19921875], [""Door"", 0.1484375]]",heard,131,8,2
+11:31:16,unknown,0.605,right,147,-48.9,"[[""small room"", 0.19921875], [""Speech"", 0.08203125]]",heard,147,17,1
+11:31:25,doorbell,0.808,right,154,-46.5,,"heard, unsure",154,0,0
+11:32:00,unknown,0.604,right,143,-31.4,"[[""small room"", 0.33203125], [""Computer keyboard"", 0.26171875]]",heard,143,13,4
+11:32:45,doorbell,0.806,right,153,-34.9,,heard,153,12,3
+11:36:25,unknown,0.791,right,158,-45.8,"[[""small room"", 0.26171875], [""Bouncing"", 0.19921875]]",heard,158,2,0
+11:36:37,unknown,0.756,front,92,-37.9,"[[""Knock"", 0.26171875], [""Music"", 0.19921875]]",heard,92,4,1
+11:36:46,unknown,0.728,front,119,-24.7,"[[""small room"", 0.26171875], [""Door"", 0.26171875]]","heard, unsure",119,0,0
+11:36:55,unknown,0.593,front,115,-24.9,"[[""Music"", 0.4140625], [""Synthesizer"", 0.4140625]]",heard,115,20,0
+11:37:05,knock,0.848,right,170,-23.5,,its place,90,18,0
+11:37:21,unknown,0.672,front,116,-37.5,"[[""Door"", 0.19921875], [""small room"", 0.19921875]]","heard, unsure",116,0,0
+11:37:30,knock,0.957,right,170,-31.1,,its place,90,9,0
+11:37:56,doorbell,0.856,front,115,-24.4,,heard,115,6,0
+11:39:35,unknown,0.543,front,75,-49.5,"[[""Typing"", 0.33203125], [""Computer keyboard"", 0.26171875]]",heard,75,7,0
+12:13:42,doorbell,0.849,front,76,-22.6,,"heard, unsure",76,0,0
+12:14:14,unknown,0.785,left,29,-41.2,"[[""Sneeze"", 0.73828125], [""Cough"", 0.5]]",heard,29,2,0
+12:14:26,unknown,0.745,front,75,-38.4,"[[""Snake"", 0.73828125], [""Rattle"", 0.66796875]]",heard,75,16,1
+12:14:45,doorbell,0.869,front,108,-8.4,,heard,108,12,1
+12:15:31,doorbell,0.830,right,148,-36.0,,heard,148,9,0
+12:17:13,unknown,0.731,front,76,-37.6,"[[""mastication"", 0.33203125], [""Speech"", 0.26171875]]",heard,76,8,0
+12:17:40,unknown,0.751,front,65,-38.9,"[[""Frog"", 0.91796875], [""Animal"", 0.890625]]","heard, unsure",65,21,21
+12:17:50,doorbell,0.836,right,150,-31.2,,heard,150,2,0
+12:17:59,unknown,0.742,front,63,-40.9,"[[""Bicycle"", 0.5859375], [""Snake"", 0.5]]",heard,63,13,2
+12:18:14,unknown,0.682,right,135,-37.1,"[[""small room"", 0.1484375], [""Speech"", 0.109375]]","heard, unsure",135,0,0
+12:18:23,unknown,0.795,front,60,-40.0,"[[""Rattle"", 0.5], [""pawl"", 0.4140625]]",heard,60,20,4
+12:18:46,unknown,0.616,right,150,-36.1,"[[""Coin (dropping)"", 0.33203125], [""Speech"", 0.19921875]]",heard,150,7,4
+12:18:57,unknown,0.709,front,116,-24.0,"[[""pawl"", 0.33203125], [""Gears"", 0.33203125]]",heard,116,14,13
+12:53:18,doorbell,0.833,left,47,-16.5,,"heard, unsure",47,0,0
+12:53:31,doorbell,0.824,left,54,-42.5,,heard,54,2,0
+12:53:47,doorbell,0.858,front,64,-42.0,,"heard, unsure",64,1,0
+12:53:59,doorbell,0.847,left,37,-22.0,,heard,37,9,7
